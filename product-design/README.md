@@ -13,6 +13,7 @@ Standards for how Marin digital products are designed and structured — not the
 - Responsive design
 - Runtime dependency rules for application assets
 - Maps
+- Page loading
 - Text, characters, copy and upload
 
 ## Files
@@ -26,6 +27,7 @@ Standards for how Marin digital products are designed and structured — not the
 - [`responsive-design.md`](responsive-design.md) — intentionally thin; the mechanics are accessibility requirements, not a separate standard yet.
 - [`runtime-dependencies.md`](runtime-dependencies.md) — local-first rules for fonts, CSS, JavaScript libraries, and other static application assets.
 - [`text-characters-copy-and-upload.md`](text-characters-copy-and-upload.md) — clean HTML on the clipboard, reading and saving files, plain characters for a CMS, and the one upload pattern.
+- [`loading.md`](loading.md) — a page stays still while it loads: layout shift, kept space, status messages, style sheets.
 - [`maps.md`](maps.md) — when to use a map, location data rules, basemap choice, markers, counts, scrolling, and privacy.
 - [`plans.md`](plans.md) — where plans for unbuilt work live, and when to delete them.
 
