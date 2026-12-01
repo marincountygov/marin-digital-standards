@@ -32,6 +32,8 @@ If a native element already provides the required semantics and behavior (`<butt
 - Each page or route has a unique, meaningful `<title>`, updated on route change in single-page applications.
 - Page language is set (`<html lang="en">`), with in-content language changes marked where feasible.
 - One clear `<h1>` per page; headings represent document structure, never visual size, and never skip levels for visual reasons.
+- A heading's level follows the page, not the component it sits in: a card title directly under the `<h1>` is an `<h2>`, and the same card under a section's `<h2>` is an `<h3>`. Where the page has no visible heading to carry a level, add a visually hidden one rather than skipping it. A visually hidden heading holds nothing that takes keyboard focus.
+- Every screen has a `<main>` that is visible, including a sign-in or other screen that stands in for the page.
 - Landmarks (`<header>`, `<nav>`, `<main>`, `<aside>`, `<footer>`) are used intentionally; when more than one of the same landmark type exists, each gets an accessible name (`aria-label`).
 - A skip link to main content is provided whenever repeated navigation precedes it, and it's visible when focused.
 - Lists use list markup; tables are used for data, never for visual layout, and data tables have a caption and header cells with `scope`.
