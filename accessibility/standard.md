@@ -36,6 +36,8 @@ If a native element already provides the required semantics and behavior (`<butt
 - Every screen has a `<main>` that is visible, including a sign-in or other screen that stands in for the page.
 - Landmarks (`<header>`, `<nav>`, `<main>`, `<aside>`, `<footer>`) are used intentionally; when more than one of the same landmark type exists, each gets an accessible name (`aria-label`).
 - A skip link to main content is provided whenever repeated navigation precedes it, and it's visible when focused.
+- The footer is the same on every page, including pages below the home page and generated pages: one `<footer>` whose link groups are each a `<nav>` with its own accessible name (for example "MarinOS footer" and "{app name} footer") holding a list of links. Footer links, and a feedback or contact link, are at least 44 by 44 CSS pixels where possible and never below the WCAG 2.2 minimum of 24 by 24.
+- No control is fixed or sticky over page content where it can cover the last links of a page or a focused control (WCAG 2.2 Focus Not Obscured). A feedback or help link sits in the page flow, above the footer.
 - Lists use list markup; tables are used for data, never for visual layout, and data tables have a caption and header cells with `scope`.
 - Accessibility affordances are never removed without an accessible replacement — a focus outline can be restyled, never deleted outright.
 
