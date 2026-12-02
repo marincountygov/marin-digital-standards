@@ -16,7 +16,7 @@ The concrete mechanics of responsive behavior are accessibility requirements, no
 
 ## Page-level navigation stays in normal document flow
 
-A header or nav bar must not be `position: sticky` or `fixed` while the page scrolls — it scrolls away with the rest of the content like everything else. This applies to every page-level header (`marin-ui`'s `.app-header`, `.site-header`, and the MarinOS banner). A sidebar "on this page" reference list (`.toc`/`.docs-toc`) is a different, accepted pattern — a side list that scrolls alongside the reader isn't the same as a persistent top bar, and may stay sticky.
+A header or nav bar must not be `position: sticky` or `fixed` while the page scrolls — it scrolls away with the rest of the content like everything else. This applies to every page-level header (`marin-ui`'s `.app-header` and the MarinOS banner). A sidebar "on this page" reference list (`.toc`/`.docs-toc`) is a different, accepted pattern — a side list that scrolls alongside the reader isn't the same as a persistent top bar, and may stay sticky.
 
 ## A filter panel can be collapsed
 
