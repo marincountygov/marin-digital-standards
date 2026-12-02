@@ -24,7 +24,7 @@ MarinOS apps and documentation are a distinct visual sub-brand under the County 
 - Use the approved MarinOS product icon (the four-square mark) beside the product title on every app — see `marin-ui` for the exact SVG/markup.
 - Group the app title and subtitle with the standard Marin gold left border.
 - Every full page carries the standard MarinOS footer — the text `MarinOS`, linked to `https://marincountygov.github.io/marin-os/`.
-- Every full page carries a standard text-only Feedback control — no icon.
+- Every full page carries one feedback link in the footer: a bordered box with the `message-square` icon and the text "Share your {app name} feedback", in the page flow above the footer border (not fixed or sticky). An app may use its own form; otherwise the MarinOS form is used.
 - Let light/dark presentation follow the operating system preference; don't add a manual theme toggle.
 
 ## Related standards
