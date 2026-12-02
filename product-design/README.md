@@ -10,6 +10,7 @@ Standards for how Marin digital products are designed and structured — not the
 - Forms
 - Errors and recovery
 - Navigation
+- Replacing a shared component (remove the old one everywhere)
 - Responsive design
 - Runtime dependency rules for application assets
 - Maps
