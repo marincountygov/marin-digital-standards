@@ -23,6 +23,7 @@ Keep descriptions short and the same length across apps:
 - **A card description is a short phrase**, at most 60 characters, with no period: *County projects*, *County departments, offices and other bodies*. The lede of the page the card opens uses the same words.
 - **Active voice, plain words.** Say what is there, not what the page does with it.
 - **No add-on clause.** Do not tack on a second idea after a comma (*County projects, with their news and outreach*). A comma only separates the items of a list.
+- **No links.** A description is plain text. Do not link a word in it (*County* to the county's page); put a link to another page in the page's tabs, cards or Source section.
 - **Marin County or the County, not County of Marin.** Use *County of Marin* only as an organization's name, such as the name of its record or a link to it.
 
 Marin UI's `home.schema.json` checks a home page card's description (length, no period at the end, no *County of Marin*).
