@@ -32,6 +32,12 @@ Marin UI's `home.schema.json` checks a home page card's description (length, no 
 
 Good link text names the destination or the action, not the mechanism of clicking: *"Apply for a building permit"* or *"Download the appeal form"*, never *"Click here"* or *"Read more"* on their own, and never a raw URL in body text unless the URL itself is what's needed. If two links on the same page have the same visible text but go to different places, add enough distinguishing text that they're not identical when read out of visual context (e.g., by a screen reader jumping link to link).
 
+A link that opens another MarinOS app on the same subject reads *"{subject} on {app name}"*: *"Community Development Agency on Marin Budget"*. A link from a Dashboard section to its tab reads the tab's name (*"Mentions"*), not *"All Community Development Agency Mentions"*.
+
+## Browser tab titles
+
+An app's home page title is *"{app name} | Marin County"* (*"Marin Pulse | Marin County"*), never *County of Marin*. A page below it is *"{page} | {app name}"* (*"Places | Marin Pulse"*). The App Shell's `audit-header.py` checks the home page title.
+
 ## Buttons and calls to action
 
 Button text describes the action it performs — *"Submit application,"* not *"Submit"* alone if the page has more than one thing being submitted; *"Save draft"* vs. *"Send"* when both exist. Avoid vague action text (*Submit, OK, Click here*) when a more specific verb phrase is available.
