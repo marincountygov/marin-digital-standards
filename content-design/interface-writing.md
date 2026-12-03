@@ -18,6 +18,16 @@ Keep heading text in sync across views of the same content — if a document's s
 
 Write every card, list, and page description — the short body text under a title, and any `<meta name="description">` — as one sentence in plain language at roughly a 9th-grade reading level: short sentence, common words, no jargon, acronyms, or internal system names the reader wouldn't already know. Don't restate the title, and don't pad it with filler like "This page describes...". A landing or index-style page gets exactly one description line — don't stack a second lede paragraph under a heading that just restates the subtitle already shown above it.
 
+Keep descriptions short and the same length across apps:
+
+- **A card description is a short phrase**, at most 60 characters, with no period: *County projects*, *County departments, offices and other bodies*. The lede of the page the card opens uses the same words.
+- **Active voice, plain words.** Say what is there, not what the page does with it.
+- **No add-on clause.** Do not tack on a second idea after a comma (*County projects, with their news and outreach*). A comma only separates the items of a list.
+- **No links.** A description is plain text. Do not link a word in it (*County* to the county's page); put a link to another page in the page's tabs, cards or Source section.
+- **Marin County or the County, not County of Marin.** Use *County of Marin* only as an organization's name, such as the name of its record or a link to it.
+
+Marin UI's `home.schema.json` checks a home page card's description (length, no period at the end, no *County of Marin*).
+
 ## Links
 
 Good link text names the destination or the action, not the mechanism of clicking: *"Apply for a building permit"* or *"Download the appeal form"*, never *"Click here"* or *"Read more"* on their own, and never a raw URL in body text unless the URL itself is what's needed. If two links on the same page have the same visible text but go to different places, add enough distinguishing text that they're not identical when read out of visual context (e.g., by a screen reader jumping link to link).
