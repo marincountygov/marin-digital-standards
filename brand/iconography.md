@@ -26,6 +26,29 @@ Before this standard, some apps had a distinctive icon in `catalog.json` but a g
 
 Every icon in the system is Lucide — there is no hand-drawn fallback anywhere, including the shared MarinOS banner mark (`.marinos-banner__icon`) and the `marinos-menu`/app-icon it's reused as. That mark is `layout-grid`, chosen as the closest structural match to the four-square shape it replaced. Treat any hand-drawn inline SVG found in a MarinOS app as a bug to fix, not a special case to preserve.
 
+## Link icons
+
+A link gets a Lucide icon that says what it does, drawn by the App Shell (see `marin-ui` `docs/components.md`, "Link context"). The icon sits before the link's words, except the outside-site icon, which sits after them. One icon per kind, always the same:
+
+| Link | Icon |
+| --- | --- |
+| Phone | `phone` |
+| Text message | `message-square` |
+| Email | `mail` |
+| PDF, Word, text file | `file-text` |
+| Excel, CSV, TSV | `file-spreadsheet` |
+| PowerPoint | `presentation` |
+| JSON, GeoJSON | `file-braces` |
+| XML, KML, Markdown | `file-code` |
+| ZIP | `file-archive` |
+| Image | `file-image` |
+| Calendar | `calendar-plus` |
+| Feed | `rss` |
+| Map | `signpost` |
+| Outside site or new tab | `external-link` |
+
+An app does not draw its own icon inside a phone, email or file link; the shell's `audit-links.py` lists one that does.
+
 ## Related standards
 
 - `typography.md` — the equivalent self-hosting rule for fonts.

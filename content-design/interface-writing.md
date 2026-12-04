@@ -32,6 +32,13 @@ Marin UI's `home.schema.json` checks a home page card's description (length, no 
 
 Good link text names the destination or the action, not the mechanism of clicking: *"Apply for a building permit"* or *"Download the appeal form"*, never *"Click here"* or *"Read more"* on their own, and never a raw URL in body text unless the URL itself is what's needed. If two links on the same page have the same visible text but go to different places, add enough distinguishing text that they're not identical when read out of visual context (e.g., by a screen reader jumping link to link).
 
+A link says what it does before anyone uses it. The App Shell adds the words and icon; the writer's part is the link text and, for a file, its size:
+
+- **A file link names its type, and its size when the data has it:** *"Adopted budget (PDF, 4.2 MB)"*. The shell adds the type to the visible text unless the link text already names it (*"Download the CSV"*). Never guess a size.
+- **A phone link shows the number as people read it** (*415-473-6528*) and dials `tel:+14154736528`. An email link shows the address or says who it reaches (*"Email the Finance team"*).
+- **Outside links open in the same tab.** Only a feed or a map opens a new tab, and it says so. Do not write *"(opens in a new tab)"* or *"(external link)"* yourself: the shell adds the hidden words and the icon.
+- **MarinOS apps and marincounty.gov are this site**, so their links get no outside-site icon.
+
 A link that opens another MarinOS app on the same subject reads *"{subject} on {app name}"*: *"Community Development Agency on Marin Budget"*. A link from a Dashboard section to its tab reads the tab's name (*"Mentions"*), not *"All Community Development Agency Mentions"*.
 
 ## Browser tab titles

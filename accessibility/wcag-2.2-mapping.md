@@ -28,6 +28,9 @@ Marin requirements mapped to the WCAG 2.2 success criteria they satisfy. WCAG it
 | Motion respects `prefers-reduced-motion` | 2.3.3 Animation from Interactions |
 | Captions and transcripts for video/audio | 1.2.2 Captions (Prerecorded), 1.2.1 Audio-only and Video-only (Prerecorded) |
 | Iframes/embeds have a meaningful `title` | 4.1.2 Name, Role, Value |
+| A link says what it does: phone, email, file type and size, map, feed, outside site | 2.4.4 Link Purpose (In Context), 1.1.1 Non-text Content |
+| A link that opens a new tab says so; outside links open in the same tab | 3.2.5 Change on Request, 3.2.2 On Input |
+| Link icons are decoration and use the link's color | 1.1.1 Non-text Content, 1.4.11 Non-text Contrast |
 | Map records are also available as a text list, with named, keyboard-operable markers | 1.1.1 Non-text Content, 1.3.1 Info and Relationships, 2.1.1 Keyboard, 4.1.2 Name, Role, Value |
 | A map cluster is a named button operated with Enter and Space, and focus is not lost when it splits | 2.1.1 Keyboard, 4.1.2 Name, Role, Value, 2.4.3 Focus Order |
 | A full-window map is a named modal dialog that Escape closes and returns focus from | 2.4.3 Focus Order, 4.1.2 Name, Role, Value, 2.1.2 No Keyboard Trap |
