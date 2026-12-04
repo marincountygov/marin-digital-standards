@@ -10,8 +10,10 @@ Focus must always be visible, and its movement must always be deliberate — nev
 - After a route change in a single-page application, move focus to a meaningful location (typically the new page's heading) so a screen reader user isn't left wherever they happened to be.
 - Never move focus unexpectedly while a user is typing or reading — a background update should not steal focus from an active field.
 - After a dynamic update (save, filter, async load), focus is not lost or reset to the top of the page without reason.
+- A menu closes when focus leaves it (Tab past its last item, Shift+Tab before its button), so an open panel never covers what gets focus next. Nothing the page draws covers any part of a focused control (WCAG 2.2 AAA, 2.4.12 Focus Not Obscured (Enhanced)).
+- An action button's focus ring is at least 2 pixels, 2 pixels outside the button, at least 3:1 against what is around it, and the gap between buttons leaves room for it (2.4.13 Focus Appearance).
 - Focusable elements are never placed inside a hidden container (`hidden`, `display: none`, or an unopened panel) — if it's not visible, it's not tabbable either.
 
 ## WCAG mapping
 
-2.4.7 Focus Visible, 2.4.11 Focus Not Obscured (Minimum), 2.4.3 Focus Order. See `wcag-2.2-mapping.md` for the full table.
+2.4.7 Focus Visible, 2.4.11 Focus Not Obscured (Minimum), 2.4.12 Focus Not Obscured (Enhanced), 2.4.13 Focus Appearance, 2.4.3 Focus Order. See `wcag-2.2-mapping.md` for the full table.
