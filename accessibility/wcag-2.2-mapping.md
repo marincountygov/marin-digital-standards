@@ -41,4 +41,13 @@ Marin requirements mapped to the WCAG 2.2 success criteria they satisfy. WCAG it
 | Repeated per-item controls (one per list row/card) have distinguishing accessible names, not identical generic labels | 2.4.6 Headings and Labels, 4.1.2 Name, Role, Value |
 | ARIA role/state matches the control's actually-implemented behavior, not a claimed pattern | 4.1.2 Name, Role, Value |
 
+| Text of a tinted state (focused or hovered menu item, pressed button or chip, current tab or step, status badge) is at least 7:1 on its tint | 1.4.6 Contrast (Enhanced) |
+| Action buttons are separate, at least 44 by 44 pixels, at least 8 pixels apart | 2.5.5 Target Size (Enhanced), 2.5.8 Target Size (Minimum) |
+| A menu closes when focus leaves it; nothing covers a focused control | 2.4.12 Focus Not Obscured (Enhanced), 2.4.11 Focus Not Obscured (Minimum) |
+| An action button's focus ring is 2 pixels, outside the button, 3:1 | 2.4.13 Focus Appearance, 2.4.7 Focus Visible |
+| Share's email link says what it does in its own words ("Email a link to this page") | 2.4.9 Link Purpose (Link Only) |
+| Every action reports success or failure in a status line that stays until the next action; a failure says what to do | 4.1.3 Status Messages, 2.2.3 No Timing, 3.3.1 Error Identification, 3.3.3 Error Suggestion |
+| A visible word on an action button starts its accessible name | 2.5.3 Label in Name |
+| Expand is a named modal dialog that keeps focus inside and returns it on close | 2.4.3 Focus Order, 2.1.2 No Keyboard Trap, 4.1.2 Name, Role, Value |
+
 See `standard.md` for the underlying principle each row supports, and `keyboard.md`/`focus.md`/`forms.md`/`color-and-contrast.md`/`documents.md` for the full requirement text.
