@@ -50,7 +50,7 @@ Say how many of the shown records are on the map and how many are not, with the 
 
 ## Links to other services
 
-Links that open another service, such as directions, open only when chosen, say they open in a new tab, and send nothing before then.
+Links that open another service, such as directions, open only when chosen, say they open in a new tab, and send nothing before then. A map link is one of the two kinds of outside link that may open a new tab (the other is a feed); see "Links" in `content-design/interface-writing.md`.
 
 ## Related standards
 
