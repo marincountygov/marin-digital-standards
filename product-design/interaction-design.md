@@ -21,7 +21,7 @@ Copy, Download, Share, Bookmark, Print, RSS and Expand are the action buttons. O
 
 - **One order, always:** Copy, Download, Share, Bookmark, Print, RSS, Expand. Sort is its own group before them and Reset sits apart.
 - **Every page has one group of page actions:** at least Share, Bookmark and Print, and Copy, Download, RSS and Expand where the page has something for them. The one exception is a home page with a search box, which has no action buttons.
-- **On a results page** (filters beside a list or table with a count), the page actions sit with Sort in one toolbar above the results. There is no separate line of buttons at the top of the page. On any other page they are in one row directly below its H1.
+- **On a results page** (filters beside a list or table with a count), the page actions sit with Sort in one toolbar above the results. There is no separate line of buttons at the top of the page. Share, Bookmark and Print stay when another view replaces the list (charts, a report builder, one record shown in place), either in the same toolbar or in the view's own. On any other page they are in one row directly below its H1.
 - **Smaller groups for parts of a page,** each acting only on its part:
   - a list on a page that is not a results page: in its toolbar, after Sort (Copy, Download, Share, Bookmark, RSS, Expand)
   - a card: at its bottom right (Copy, Share)
