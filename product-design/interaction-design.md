@@ -20,6 +20,7 @@ Turning a service into a concrete sequence of resident actions.
 Copy, Download, Share, Bookmark, Print, RSS and Expand are the action buttons. One shared component draws them in every app (`<marin-actions>`, Marin App Shell 2.21.0 and later), so they look, read and behave the same everywhere. An app says which ones it wants and what they act on; it never builds them by hand. The shell's `audit-actions.py` lists any that are.
 
 - **One order, always:** Copy, Download, Share, Bookmark, Print, RSS, Expand. Sort is its own group before them and Reset sits apart.
+- **Only the designated buttons share the row.** A toolbar holds Sort, a choice of layout, the action buttons and a tool's own buttons, and nothing else: no dropdown, checkbox, search box, count, label or other text. Anything else goes on its own line below the buttons.
 - **Every page has one group of page actions:** at least Share, Bookmark and Print, and Copy, Download, RSS and Expand where the page has something for them. The one exception is a home page with a search box, which has no action buttons.
 - **On a results page** (filters beside a list or table with a count), the page actions sit with Sort in one toolbar above the results. There is no separate line of buttons at the top of the page. Share, Bookmark and Print stay when another view replaces the list (charts, a report builder, one record shown in place), either in the same toolbar or in the view's own. On any other page they are in one row directly below its H1.
 - **Smaller groups for parts of a page,** each acting only on its part:
