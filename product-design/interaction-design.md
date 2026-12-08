@@ -21,7 +21,7 @@ Copy, Download, Share, Bookmark, Print, RSS and Expand are the action buttons. O
 
 - **One order, always:** Copy, Download, Share, Bookmark, Print, RSS, Expand. Sort is its own group before them and Reset sits apart.
 - **Only the designated buttons share the row.** A toolbar holds Sort, a choice of layout, the action buttons and a tool's own buttons, and nothing else: no dropdown, checkbox, search box, count, label or other text. Anything else goes on its own line below the buttons.
-- **Every page has one group of page actions:** at least Share, Bookmark and Print, and Copy, Download, RSS and Expand where the page has something for them. The one exception is a home page with a search box, which has no action buttons.
+- **Every page has one group of page actions:** at least Share, Bookmark and Print, and Copy, Download, RSS and Expand where the page has something for them. The one exception is a home page with a search box, which has no action buttons. A search results page has Share, Bookmark and Print below its count.
 - **On a results page** (filters beside a list or table with a count), the page actions sit with Sort in one toolbar above the results. There is no separate line of buttons at the top of the page. Share, Bookmark and Print stay when another view replaces the list (charts, a report builder, one record shown in place), either in the same toolbar or in the view's own. On any other page they are in one row directly below its H1.
 - **Smaller groups for parts of a page,** each acting only on its part:
   - a list on a page that is not a results page: in its toolbar, after Sort (Copy, Download, Share, Bookmark, RSS, Expand)
@@ -75,6 +75,20 @@ Every page with a filter column beside a list of results looks and works the sam
 - **The column keeps accessibility so the app does not have to.** A field tabbed into view is never hidden under the pinned title; a long list scrolls inside the column; the count of results is announced once, after the person stops typing; a choice that cannot be used (a date range that ends before it starts) says why; no option is ever disabled, so every option stays reachable by keyboard; the column works at 320 px and with forced colors.
 - **Service areas, departments and agencies run A to Z.** Wherever a list, table, card grid, chart or filter group names service areas, departments, divisions, agencies or other County bodies, they are in alphabetical order by name, and a list of them opens sorted by name ("Name, A to Z" is the pressed sort). Other sorts stay available. A chart titled as a ranking ("Largest departments") may order by amount. A page that reproduces a printed book (a schedule) keeps the book's order.
 - **Stats shows only what is relevant to the filter.** A summary of the whole (such as the County overview) appears under Stats only while nothing narrows the selection (no search and no filter choice; the year is not a filter). Once a filter is chosen, Stats shows the figures for that selection alone.
+
+## Search
+
+Search finds things and opens them. (Narrowing a list already on the page is filtering, above.) It looks and works the same in every app, because one shared component draws it (`<marin-search>`, Marin App Shell 2.26.0). An app writes no search of its own.
+
+- **The box is labelled "Search",** with no placeholder and no help text. On a home page it comes before the cards.
+- **Every search has a results page** with its own address, so a search can be shared, bookmarked and gone back to. Pressing Enter on a home page opens it. Typing shows the best few results first.
+- **Headings say which app the results open,** by the app's name, when a search covers more than one app. A search of one app groups results by kind.
+- **An app's own results come first.** In MarinOS, the group with the best match comes first. Inside a group, the best match does.
+- **A result says what it is:** its name, then its kind or what it is part of, then a line of text with the words marked. Two results never look the same.
+- **Every result that is counted can be reached.** A long group ends with a button that shows the rest.
+- **A failure never looks like no match.** "0 results" means nothing matched. When search could not load, it says so and offers to try again.
+- **It works without a mouse, and is announced once.** Arrow keys move through results, Escape clears the box, and a screen reader hears the count after the person stops typing.
+- **A search of one set of documents** shows its results in place, with no page of its own.
 
 ## Steps layout
 
