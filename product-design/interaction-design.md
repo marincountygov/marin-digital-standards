@@ -90,7 +90,7 @@ A workflow of several steps, where the whole app is the sequence (a guided proce
 - **Add "On this page"** for the current step: links to its sections, in words that still make sense read alone.
 - **Work without script and in print.** Without JavaScript every step shows and the list links jump down the page. Print shows every step.
 - **Move focus to the step heading** when the person changes step, including with the browser's Back and Forward, and keep the step in the address so Back and shared links work.
-- **Name the step in the page title,** such as "Marin Spec: Resolve (step 3 of 6)", and restore the page's own title on any other tab (WCAG 2.4.2).
+- **Name the step in the page title,** such as "Marin Chat: Project spec: Resolve (step 3 of 6)", and restore the page's own title on any other tab (WCAG 2.4.2).
 
 ## Cards
 
