@@ -41,6 +41,8 @@ Marin requirements mapped to the WCAG 2.2 success criteria they satisfy. WCAG it
 | Repeated per-item controls (one per list row/card) have distinguishing accessible names, not identical generic labels | 2.4.6 Headings and Labels, 4.1.2 Name, Role, Value |
 | ARIA role/state matches the control's actually-implemented behavior, not a claimed pattern | 4.1.2 Name, Role, Value |
 | Text of a tinted state (focused or hovered menu item, pressed button or chip, current tab or step, status badge) is at least 7:1 on its tint | 1.4.6 Contrast (Enhanced) |
+| A link's words are at least 7:1 | 1.4.6 Contrast (Enhanced) |
+| A card's name and checkbox are targets of at least 44 by 44 pixels | 2.5.5 Target Size (Enhanced) |
 | Action buttons are separate, at least 44 by 44 pixels, at least 8 pixels apart | 2.5.5 Target Size (Enhanced), 2.5.8 Target Size (Minimum) |
 | A menu closes when focus leaves it; nothing covers a focused control | 2.4.12 Focus Not Obscured (Enhanced), 2.4.11 Focus Not Obscured (Minimum) |
 | An action button's focus ring is 2 pixels, outside the button, 3:1 | 2.4.13 Focus Appearance, 2.4.7 Focus Visible |

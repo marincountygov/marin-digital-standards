@@ -115,6 +115,7 @@ A workflow of several steps, where the whole app is the sequence (a guided proce
 - **Three sizes on a card, the same everywhere:** the name 1.25rem and bold, the text 1rem, a small line 0.875rem and regular weight.
 - **The name opens the page of the thing.** A card has no badges except a status, shown with the shared status badge. A kind, category, type or department is text or a filter, not a badge.
 - **A card shows a name, then a description or one or two figures.** One small line shows only when the name cannot tell two cards apart. Everything else is on the thing's own page.
+- **The name and any checkbox are targets of at least 44 by 44 pixels.**
 - **A card never opens in place.** It has no accordion and no form controls. The one exception is Marin Mentions, where a person clips stories.
 - **An icon shows only when it tells cards apart:** when a list mixes kinds of things, or the cards are ways into a section. Every card in the list has one, or none does.
 - **One function draws every card** (`marinCard`, Marin App Shell 3.0.0 and later). An app passes the data and never builds a card by hand. The shell's `audit-cards.py` lists any that are.
@@ -130,6 +131,7 @@ A workflow of several steps, where the whole app is the sequence (a guided proce
 ## Compare
 
 - **Where a list has numbers worth comparing,** people can pick two or three things from their cards and see them in one table. It is off unless an app needs it.
+- **A pick shows where it was made.** The card says what happened, with a link to the comparison once two are picked, and its button shows a check, not color alone.
 - **The address holds the comparison,** so it can be shared and bookmarked.
 - **Compare has one fixed set of fields.** Choosing measures and building a document belongs in Reports.
 
