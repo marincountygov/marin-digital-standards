@@ -23,7 +23,7 @@ How an app handles the text people bring in, copy out and save. These rules exis
 
 - **Files are UTF-8.** A CSV starts with a byte-order mark so Excel reads accents and apostrophes correctly. `marinDownload` adds it.
 - **Name files for what they are** (`marinmagic-output.md`) and use the right type.
-- **Several formats are one button with a menu.** Copy and Download each open a menu of the formats of what they act on, in a fixed order (Text, HTML, Markdown for content; CSV, JSON for a table). The shell's action buttons draw them (`interaction-design.md`, "Action buttons").
+- **Several formats are one button with a menu.** Copy and Download each open a menu of the formats of what they act on, in a fixed order (Text, HTML, Markdown for words; CSV, JSON for data, and JSON last in Copy). The shell's action buttons draw them (`interaction-design.md`, "Action buttons").
 
 ## Upload
 
