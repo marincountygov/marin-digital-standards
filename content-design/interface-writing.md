@@ -16,17 +16,25 @@ Keep heading text in sync across views of the same content — if a document's s
 
 ## Descriptions
 
-Write every card, list, and page description — the short body text under a title, and any `<meta name="description">` — as one sentence in plain language at roughly a 9th-grade reading level: short sentence, common words, no jargon, acronyms, or internal system names the reader wouldn't already know. Don't restate the title, and don't pad it with filler like "This page describes...". A landing or index-style page gets exactly one description line — don't stack a second lede paragraph under a heading that just restates the subtitle already shown above it.
+Write every description — an app's, a card's, a page's lede and any `<meta name="description">` — in plain language at an 8th-grade reading level, in active voice, with common words. No jargon, acronyms or system names a member of the public would not know. Don't restate the title, and don't pad it with filler like "This page…" or "A tool that…". A landing or index-style page gets exactly one description line — don't stack a second lede paragraph under a heading that just restates the subtitle already shown above it.
 
-Keep descriptions short and the same length across apps:
+| Kind | Where it shows | Starts with | Length | Ends with a period |
+| --- | --- | --- | --- | --- |
+| App description | Marin OS catalog card, app header, the app's home page meta, GitHub About, README first line | a verb | 60 characters or less | no |
+| Section card | home page card, and the lede and meta of the page it opens | a noun | 60 characters or less | no |
+| Record page meta (a department, a job, a project) | meta only | as the data has it | 160 characters or less | yes |
+| Record card text | lists of results | as the data has it | about two lines, cut by the shell | as the data has it |
 
-- **A card description is a short phrase**, at most 60 characters, with no period: *County projects*, *County departments, offices and other bodies*. The lede of the page the card opens uses the same words.
-- **Active voice, plain words.** Say what is there, not what the page does with it.
+- **An app description starts with a verb.** An app is a tool, so say what you can do with it: *Make a QR code for a County website*, *Search County job classes and pay rates*. Verbs to use: Find, Search, Browse, Explore, Read, Learn, Watch, Make, Turn, Hide, Zip, Open, Estimate, Use (and Ask, Build, Check, Compare, Get, Plan, Track, Write).
+- **An app description is written once**, as `project.description` in the app's `marin.yml`. The meta, the header, the catalog, the GitHub About text and the README's first line use the same words.
+- **A section card is a short noun phrase** with no period: *County projects*, *County departments, offices and other bodies*. A row of cards that each start with *Browse* reads badly. The page the card opens uses the same words as its lede and meta.
+- **A record page's meta comes from its data**, never made up: the whole sentences that fit in 160 characters. When the first sentence alone is longer, use a built line: *Probation, a Marin County department.* Record text keeps the data's own words, including an organization's name.
 - **No add-on clause.** Do not tack on a second idea after a comma (*County projects, with their news and outreach*). A comma only separates the items of a list.
 - **No links.** A description is plain text. Do not link a word in it (*County* to the county's page); put a link to another page in the page's tabs, cards or Source section.
 - **Marin County or the County, not County of Marin.** Use *County of Marin* only as an organization's name, such as the name of its record or a link to it.
+- **Words to leave out:** CMS, SB272, AES, runtime, vendored, configured, delimited, leverage, utilize, and *view* (say what the person does: open, read, see).
 
-Marin UI's `home.schema.json` checks a home page card's description (length, no period at the end, no *County of Marin*).
+The App Shell's `audit-descriptions.py` checks these in every app (length, period, first verb, County of Marin, blocked words, the meta and header against `marin.yml`, each home card against the page it opens) and notes text that reads above grade 8. Marin UI's `home.schema.json` checks a home page card's description.
 
 ## Links
 
