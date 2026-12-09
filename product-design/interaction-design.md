@@ -17,15 +17,15 @@ Turning a service into a concrete sequence of resident actions.
 
 ## Action buttons
 
-Copy, Download, Share, Bookmark, Print, RSS and Expand are the action buttons. One shared component draws them in every app (`<marin-actions>`, Marin App Shell 2.21.0 and later), so they look, read and behave the same everywhere. An app says which ones it wants and what they act on; it never builds them by hand. The shell's `audit-actions.py` lists any that are.
+Compare, Copy, Download, Share, Bookmark, Print, RSS and Expand are the action buttons. One shared component draws them in every app (`<marin-actions>`, Marin App Shell 2.21.0 and later), so they look, read and behave the same everywhere. An app says which ones it wants and what they act on; it never builds them by hand. The shell's `audit-actions.py` lists any that are.
 
-- **One order, always:** Copy, Download, Share, Bookmark, Print, RSS, Expand. Sort is its own group before them and Reset sits apart.
+- **One order, always:** Compare, Copy, Download, Share, Bookmark, Print, RSS, Expand. Sort is its own group before them and Reset sits apart.
 - **Only the designated buttons share the row.** A toolbar holds Sort, a choice of layout, the action buttons and a tool's own buttons, and nothing else: no dropdown, checkbox, search box, count, label or other text. Anything else goes on its own line below the buttons.
 - **Every page has one group of page actions:** at least Share, Bookmark and Print, and Copy, Download, RSS and Expand where the page has something for them. The one exception is a home page with a search box, which has no action buttons. A search results page has Share, Bookmark and Print below its count.
 - **On a results page** (filters beside a list or table with a count), the page actions sit with Sort in one toolbar above the results. There is no separate line of buttons at the top of the page. Share, Bookmark and Print stay when another view replaces the list (charts, a report builder, one record shown in place), either in the same toolbar or in the view's own. On any other page they are in one row directly below its H1.
 - **Smaller groups for parts of a page,** each acting only on its part:
   - a list on a page that is not a results page: in its toolbar, after Sort (Copy, Download, Share, Bookmark, RSS, Expand)
-  - a card: at its bottom right (Copy, Share)
+  - a card: at its bottom right (Compare, Copy, Download, Share, each only when it has something to act on)
   - a table: directly above it, never below (Copy, Download, Expand)
   - a chart or an image: at its top right (Copy, Download, Expand)
   - a presentation: in its toolbar (Copy, Download, Print, Expand)
@@ -110,12 +110,28 @@ A workflow of several steps, where the whole app is the sequence (a guided proce
 
 ## Cards
 
-- **One card.** Every card is the same surface in every app: a border, a soft shadow, and the same padding and corners. An app does not redraw a card's surface. A card whose colors change with a state (for example one that fades its edge while idle) changes them through the card's three color properties, not by restyling it. The one variant is a quieter card for a second-level list, and a card that holds one main thing may have more padding.
+- **One card.** Every card is the same surface in every app: a border, a soft shadow, and the same padding and corners. An app does not redraw a card's surface. A card whose colors change with a state (for example one that fades its edge while idle) changes them through the card's three color properties, not by restyling it. A card that holds one main thing may have more padding.
 - **A card is for a thing a person picks.** Text a person reads (a document, an "On this page" list, a step's part) goes in a plain bordered box with no shadow, so a page of items and a page of reading look different at a glance.
 - **Three sizes on a card, the same everywhere:** the name 1.25rem and bold, the text 1rem, a small line 0.875rem and regular weight.
 - **The name opens the page of the thing.** A card has no badges except a status, shown with the shared status badge. A kind, category, type or department is text or a filter, not a badge.
-- **A card shows what identifies the thing and its one or two figures.** Everything else is on the thing's own page.
+- **A card shows a name, then a description or one or two figures.** One small line shows only when the name cannot tell two cards apart. Everything else is on the thing's own page.
+- **A card never opens in place.** It has no accordion and no form controls. The one exception is Marin Mentions, where a person clips stories.
+- **An icon shows only when it tells cards apart:** when a list mixes kinds of things, or the cards are ways into a section. Every card in the list has one, or none does.
+- **One function draws every card** (`marinCard`, Marin App Shell 3.0.0 and later). An app passes the data and never builds a card by hand. The shell's `audit-cards.py` lists any that are.
 - **A list of cards** is one column with 1rem between cards, or two or three columns that become one on a narrow screen. Names on cards are written as a department's are, not in the capitals the data has.
+
+## Pages opened from cards
+
+- **One layout:** the name as the page's one main heading, with any status; one row of action buttons; facts; a section for each topic; related things as cards; the source last.
+- **Nothing in the way:** no filter column, breadcrumbs, accordions, or text that explains the page.
+- **One permanent address for each thing,** from its source's own id. The tab's title names the thing first.
+- **Opening moves focus to the name. Back returns to the same card,** with the same filters, sort and scroll.
+
+## Compare
+
+- **Where a list has numbers worth comparing,** people can pick two or three things from their cards and see them in one table. It is off unless an app needs it.
+- **The address holds the comparison,** so it can be shared and bookmarked.
+- **Compare has one fixed set of fields.** Choosing measures and building a document belongs in Reports.
 
 ## Flow types
 
