@@ -39,7 +39,7 @@ Compare, Copy, Download, Share, Bookmark, Print, RSS and Expand are the action b
 - **Expand opens a table, chart, image, presentation, map, list or tool at the size of the screen,** with its own buttons still above it. It is named "Fullscreen" and "Exit fullscreen"; Escape closes it and focus returns to the button.
 - **Icons only.** Every action button is an icon with no visible word, in every group and at every width. Each is named with `aria-label` and `title`, so screen readers say the name and a pointer shows it.
 - **Space every button.** Each action button stands on its own with its own border, at least 44 by 44 pixels, at least 8 pixels from the next one (side to side and between rows), with 16 pixels between groups. Buttons are never joined edge to edge. An app does not change these sizes.
-- **Every action says what happened.** Each group has a status line beside it that everyone sees and screen readers hear. A success is short ("Link copied.", "CSV file downloaded."). A failure is read at once, shows an alert icon with its words, and says what to do ("Couldn't copy. Select the text below and copy it yourself."); when a copy fails, the text appears in a box, selected, with focus on it. A message stays until the next action; it is never cleared on a timer. A card's messages go to its list's status line and name the item. The words are the shell's, the same in every app.
+- **Every action says what happened.** Each group has a status line beside it that everyone sees and screen readers hear. A success is short ("Link copied.", "CSV file downloaded."). A failure is read at once, shows an alert icon with its words, and says what to do ("Couldn't copy. Select the text below and copy it yourself."); when a copy fails, the text appears in a box, selected, with focus on it. A message stays until the next action; it is never cleared on a timer. A card's messages are on the card, below its buttons, so they are in sight in a long list, and name the item. The words are the shell's, the same in every app.
 - **Every icon button has an `aria-label` and a `title`, and a menu button reports `aria-expanded`.**
 
 ## Other buttons
@@ -115,6 +115,7 @@ A workflow of several steps, where the whole app is the sequence (a guided proce
 - **Three sizes on a card, the same everywhere:** the name 1.25rem and bold, the text 1rem, a small line 0.875rem and regular weight.
 - **The name opens the page of the thing.** A card has no badges except a status, shown with the shared status badge. A kind, category, type or department is text or a filter, not a badge.
 - **A card shows a name, then a description or one or two figures.** One small line shows only when the name cannot tell two cards apart. Everything else is on the thing's own page.
+- **The name and any checkbox are targets of at least 44 by 44 pixels.**
 - **A card never opens in place.** It has no accordion and no form controls. The one exception is Marin Mentions, where a person clips stories.
 - **An icon shows only when it tells cards apart:** when a list mixes kinds of things, or the cards are ways into a section. Every card in the list has one, or none does.
 - **One function draws every card** (`marinCard`, Marin App Shell 3.0.0 and later). An app passes the data and never builds a card by hand. The shell's `audit-cards.py` lists any that are.
@@ -130,6 +131,7 @@ A workflow of several steps, where the whole app is the sequence (a guided proce
 ## Compare
 
 - **Where a list has numbers worth comparing,** people can pick two or three things from their cards and see them in one table. It is off unless an app needs it.
+- **A pick shows where it was made.** The card says what happened, with a link to the comparison once two are picked, and its button shows a check, not color alone.
 - **The address holds the comparison,** so it can be shared and bookmarked.
 - **Compare has one fixed set of fields.** Choosing measures and building a document belongs in Reports.
 
