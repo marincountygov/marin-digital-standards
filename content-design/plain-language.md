@@ -52,6 +52,10 @@ For high-impact content, recommend testing with real readers rather than relying
 
 A readability formula can flag complexity, but it can't prove readers can actually use the content — don't treat a passing score as proof of clarity.
 
+## Release notes
+
+Pull request titles and their points are read by the public on each app's Updates page. See `release-notes.md`.
+
 ## What this doesn't cover
 
 Preserving legal/policy meaning while rewriting, and the specific limits on what plain language can and can't simplify away, are a `marin-skills/plain-language-review` workflow concern — this document is what "good" looks like, not how to safely apply it to a specific piece of legal or policy content.
