@@ -46,7 +46,7 @@ Because CSP here is delivered via `<meta>` (see above), `frame-ancestors` is not
 
 ## Secrets and dependencies
 
-No client-side secrets, ever — a static site's entire JavaScript payload is public by construction, so anything that looks like a secret in it already is one, leaked. No committed secrets in the repository, including in history. Dependencies are reviewed before adoption, kept behind a lockfile where the tooling supports one, and the runtime CDN policy in `product-design/runtime-dependencies.md` applies to security-relevant scripts exactly as it does to fonts and icons — no unreviewed third-party script tags.
+No client-side secrets, ever — a static site's entire JavaScript payload is public by construction, so anything that looks like a secret in it already is one, leaked. No committed secrets in the repository, including in history. No dependency is used until it is approved under `dependencies.md` and is on `approved-dependencies.json`. Dependencies are kept behind a lockfile where the tooling supports one, and the runtime CDN policy in `product-design/runtime-dependencies.md` applies to security-relevant scripts exactly as it does to fonts and icons — no unreviewed third-party script tags.
 
 Secret scanning, push protection, and dependency scanning are handled at the GitHub organization level (Advanced Security), not reimplemented per repository — `security.json`'s monitoring section records that org-level status rather than a custom scanner duplicating it.
 

@@ -4,6 +4,8 @@ Marin digital products should not depend on third-party CDNs or external present
 
 This standard covers static presentation/runtime assets such as fonts, CSS frameworks, JavaScript libraries, icon sets, images, and component assets. It does not prohibit intentional data/API integrations when the external dependency is part of the service design and has an accessible loading, error, and recovery path.
 
+Whether outside code may be used at all is decided under `marin-digital-standards/security/dependencies.md`. This standard covers how an approved asset is served.
+
 ## Default rule
 
 Core interface assets must be first-party and local to the application or supplied by `marin-ui`.
@@ -61,6 +63,7 @@ Before publication, reviewers should verify that:
 
 ## Related standards
 
+- `marin-digital-standards/security/dependencies.md` — how outside code is requested, approved, checked and removed.
 - `marin-digital-standards/brand/typography.md` — approved typefaces and the MarinOS Open Sans body/UI font standard.
 - `marin-digital-standards/brand/iconography.md` — the approved Lucide icon system and the same self-hosting rule applied to icon libraries.
 - `responsive-design.md` — apps must remain usable on narrow viewports and at zoom; local assets must not introduce layout breakage.

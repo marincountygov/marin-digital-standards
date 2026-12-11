@@ -1,0 +1,29 @@
+name: Check
+
+# The approved list must be complete, and this repo must follow it too.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  approved-list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: marin-digital-standards
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: marincountygov/marin-app-shell
+          ref: main
+          path: marin-app-shell
+          persist-credentials: false
+      - run: python3 marin-app-shell/scripts/audit-dependencies.py --check-list
+      - run: python3 marin-app-shell/scripts/audit-dependencies.py marin-digital-standards --fail
