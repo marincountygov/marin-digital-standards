@@ -581,6 +581,22 @@
       ]
     },
     {
+      "name": "pypdf",
+      "version": "7.2.0",
+      "kind": "pypi",
+      "type": "build",
+      "repos": [
+        "marin-data"
+      ],
+      "use": "Read the numbers in County budget books, run by hand",
+      "source": "https://pypi.org/project/pypdf/",
+      "license": "BSD-3-Clause",
+      "owner": "Platform owner",
+      "reason": "Budget books are complex PDF files, which are hard to read safely by hand. It needs no other packages, and the scripts check their numbers against the totals each book prints.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
       "name": "pillow",
       "version": "12.3.0",
       "kind": "pypi",
