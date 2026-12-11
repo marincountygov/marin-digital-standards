@@ -1,0 +1,1082 @@
+{
+  "$comment": "The only place outside code is approved. The rules are in dependencies.md. marin-app-shell/scripts/audit-dependencies.py compares every repo with this list. An entry with an end date is temporary, and the check fails after that date.",
+  "schema": 1,
+  "dependencies": [
+    {
+      "name": "SheetJS Community Edition",
+      "version": "0.20.3",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "marin-anonymizer",
+        "marin-magic"
+      ],
+      "use": "Open Excel files people choose",
+      "source": "https://cdn.sheetjs.com/",
+      "license": "Apache-2.0",
+      "owner": "Platform owner",
+      "reason": "Excel files are a complex format from people we do not know, so a well-kept reader is safer than our own. Phase 5 of the dependency plan tests a smaller reader.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "xlsx.full.min.js": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41"
+      }
+    },
+    {
+      "name": "Chart.js",
+      "version": "4.5.1",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "marin-census",
+        "marin-docs",
+        "marin-links",
+        "marin-mentions",
+        "marin-pulse",
+        "marin-ui"
+      ],
+      "use": "Draw charts",
+      "source": "https://www.npmjs.com/package/chart.js",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "One shared copy, no extra packages. Temporary while we try our own accessible charts.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "ends": "2027-06-30",
+      "sha256": {
+        "chart.min.js": "ecc3cd1eeb8c34d2178e3f59fd63ec5a3d84358c11730af0b9958dc886d7652a"
+      }
+    },
+    {
+      "name": "Pico CSS",
+      "version": "2.1.1",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "marin-app-shell",
+        "marin-ui"
+      ],
+      "use": "Base styles, built into the App Shell that every app installs",
+      "source": "https://www.npmjs.com/package/@picocss/pico",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Every page depends on it, so a swap is high risk. No code runs.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "pico.min.css": "fbc9a63fc9fc9f72d12fd7fc9806e11fa9f77ae4f9cad146b27003a1119ba3db"
+      }
+    },
+    {
+      "name": "Open Sans",
+      "version": "Variable font (wdth, wght)",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "*"
+      ],
+      "use": "Body and interface font",
+      "source": "https://fonts.google.com/specimen/Open+Sans",
+      "license": "OFL-1.1",
+      "owner": "Platform owner",
+      "reason": "The approved County web font, served from our own site.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "OpenSans-VariableFont_wdth,wght.woff2": "70f628578c0b44ed6aed3780ca7d08ede0bd64035f7d0c8f6b3e2a3001b3796b"
+      }
+    },
+    {
+      "name": "Jost",
+      "version": "3.710",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "*"
+      ],
+      "use": "Heading font",
+      "source": "https://fonts.google.com/specimen/Jost",
+      "license": "OFL-1.1",
+      "owner": "Platform owner",
+      "reason": "The approved County heading font, served from our own site.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "Jost-wght.ttf": "6343b70971000b04c5d401c96ae08ce371086135e999d5e1e1413039c0213076"
+      }
+    },
+    {
+      "name": "Tabulator",
+      "version": "6.6.1",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "marin-csv"
+      ],
+      "use": "The editable grid",
+      "source": "https://www.npmjs.com/package/tabulator-tables",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "A keyboard-friendly editable grid is hard to rebuild well.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "tabulator.min.js": "5f945a0327dacb19e50e1abed0942d2563848bcf5220998df325afa74cce3c34",
+        "tabulator.min.css": "ff598d8e961398e09a8e52ab21740e5ed952c84feebbdacec8f8a362dd3f73db"
+      }
+    },
+    {
+      "name": "Papa Parse",
+      "version": "5.7.0",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "marin-csv"
+      ],
+      "use": "Double-check our own CSV reader",
+      "source": "https://www.npmjs.com/package/papaparse",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "A second reader catches mistakes before a person saves a changed file.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "papaparse.min.js": "4d5d2d6e3282b66aafaa5e6de8ca3ae06f8d3440111ae99c6a30f6c00cfac33e"
+      }
+    },
+    {
+      "name": "PptxGenJS with JSZip 3.10.1",
+      "version": "4.0.0",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "marin-learn"
+      ],
+      "use": "Make PowerPoint files",
+      "source": "https://www.npmjs.com/package/pptxgenjs",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "PowerPoint is a complex file format. It loads only when a person exports.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "pptxgen.bundle.js": "ab17e9c619b099cee283f0b5010c846585976a1e3d81b841153dc86bbc52cf51"
+      },
+      "brings": [
+        {
+          "name": "jszip",
+          "version": "3.10.1"
+        }
+      ]
+    },
+    {
+      "name": "zip.js",
+      "version": "2.8.60",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "marin-zipper"
+      ],
+      "use": "Make and open zip files",
+      "source": "https://github.com/gildas-lormeau/zip.js",
+      "license": "BSD-3-Clause",
+      "owner": "Platform owner",
+      "reason": "It is the whole product, and it handles encryption, which we do not write ourselves.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "zip-native.min.js": "b46bed51fc8397a12dcb7e2948cf36f0ebfeb49fd2335cac66f2ce3b082769d5"
+      }
+    },
+    {
+      "name": "QRCode for JavaScript",
+      "version": "qrcode-terminal 0.12.0 copy",
+      "kind": "file",
+      "type": "visitor",
+      "repos": [
+        "marin-links",
+        "marin-qr"
+      ],
+      "use": "Make QR codes",
+      "source": "https://www.npmjs.com/package/qrcode-terminal",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Small and stable. Our copy adds a loader; the QR math is unchanged.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "qrcode.js": "6a0ea00c5af45f5364d2a8e5446407d031ec52de944fe71f1b524e88bfed4bf5"
+      }
+    },
+    {
+      "name": "fast-xml-parser",
+      "version": "5.12.1",
+      "kind": "npm",
+      "type": "build",
+      "repos": [
+        "marin-mentions"
+      ],
+      "use": "Read news feeds from outside sites",
+      "source": "https://www.npmjs.com/package/fast-xml-parser",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Feeds come from people we do not know, so a well-kept reader is safer than our own.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "integrity": "sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==",
+      "brings": [
+        {
+          "name": "@nodable/entities",
+          "version": "3.1.0",
+          "license": "MIT",
+          "integrity": "sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ=="
+        },
+        {
+          "name": "anynum",
+          "version": "1.0.1",
+          "license": "MIT",
+          "integrity": "sha512-N6//FLET/tXYNM/F6ABca1oH6fWB+KlTt909Le28WMDBk8oaT4vY17DCrwg2MvmuqUKt3Ni4N5dGJ/EoBgcO6A=="
+        },
+        {
+          "name": "fast-xml-builder",
+          "version": "1.3.2",
+          "license": "MIT",
+          "integrity": "sha512-OX91VSlShLPDgRZV7tk/YQ4l8tT75QziF5Ixg8g4PFbCVPjuTWwN+yQfAxLJ0dufJpprdOd6HlM74Jhd39TcBQ=="
+        },
+        {
+          "name": "is-unsafe",
+          "version": "2.0.3",
+          "license": "MIT",
+          "integrity": "sha512-ZBllczCCO267vgdFb6Tq3pv+LhHaCiGMdr+ZsuL+OopruAg7S+3ZDs1vD0RPC0uSrkjzbraxaGjtX1YBxjPeFQ=="
+        },
+        {
+          "name": "path-expression-matcher",
+          "version": "1.6.2",
+          "license": "MIT",
+          "integrity": "sha512-enSlaiat05iasnzmgNxRj8reFdj3puY2QpNgP1aPIaVfT6nn9ICuPoFlKHk8EN22HcwewshO+mN2DGbkCEOtqQ=="
+        },
+        {
+          "name": "strnum",
+          "version": "2.5.1",
+          "license": "MIT",
+          "integrity": "sha512-UM4nTLWzQiDBseVxUGxN0wJzIk0UU89Qi7pKXz9qISo+lhviJikTuikBsK/oFRlpvYHvSdz0TVoLyQ+sEpYwxA=="
+        },
+        {
+          "name": "xml-naming",
+          "version": "0.3.1",
+          "license": "MIT",
+          "integrity": "sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og=="
+        }
+      ]
+    },
+    {
+      "name": "js-yaml",
+      "version": "4.3.2",
+      "kind": "npm",
+      "type": "build",
+      "repos": [
+        "marin-mentions"
+      ],
+      "use": "Read the monitor settings files",
+      "source": "https://www.npmjs.com/package/js-yaml",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Temporary until the settings files move to JSON.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "ends": "2027-03-31",
+      "integrity": "sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==",
+      "brings": [
+        {
+          "name": "argparse",
+          "version": "2.0.1",
+          "license": "Python-2.0",
+          "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="
+        }
+      ]
+    },
+    {
+      "name": "papaparse",
+      "version": "5.7.0",
+      "kind": "npm",
+      "type": "build",
+      "repos": [
+        "marin-csv"
+      ],
+      "use": "Copy the approved Papa Parse file into the app",
+      "source": "https://www.npmjs.com/package/papaparse",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "The source of the approved file.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "integrity": "sha512-qBGxg/7Q3Kl9Wfhrz2Z74UnvnHTXLNG6jmKJFeBvP2+y4lV7So+7SR62+Zd47JvdrCkX+nDcnr0ObPzek/+6RA=="
+    },
+    {
+      "name": "tabulator-tables",
+      "version": "6.6.1",
+      "kind": "npm",
+      "type": "build",
+      "repos": [
+        "marin-csv"
+      ],
+      "use": "Copy the approved Tabulator files into the app",
+      "source": "https://www.npmjs.com/package/tabulator-tables",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "The source of the approved files.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "integrity": "sha512-8A77aN30vJS34w1P5h4HtgEajB7vX2v0AD1fXFIKxp6SxplpGGfKn0Y4ouY91+6gdGK8/quqXoCA2LkrhBVE3A=="
+    },
+    {
+      "name": "axe-core",
+      "version": "4.14.1",
+      "kind": "file",
+      "type": "test",
+      "repos": [
+        "marin-app-shell"
+      ],
+      "use": "Accessibility scans of every app, run from the App Shell",
+      "source": "https://www.npmjs.com/package/axe-core",
+      "license": "MPL-2.0",
+      "owner": "Platform owner",
+      "reason": "Never reaches visitors, and improves every app. The license asks only that changes to its own files are shared, and we change nothing.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "sha256": {
+        "axe.min.js": "29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c"
+      }
+    },
+    {
+      "name": "playwright",
+      "version": "1.65.2",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "*"
+      ],
+      "use": "Browser tests",
+      "source": "https://pypi.org/project/playwright/",
+      "license": "Apache-2.0",
+      "owner": "Platform owner",
+      "reason": "The only real browser test. Matches the test container.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "brings": [
+        {
+          "name": "greenlet",
+          "version": "3.5.6"
+        },
+        {
+          "name": "pyee",
+          "version": "13"
+        }
+      ]
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "marin-anonymizer",
+        "marin-magic"
+      ],
+      "use": "Make Excel files to test with",
+      "source": "https://pypi.org/project/openpyxl/",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Tests need real Excel files made by another tool.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "brings": [
+        {
+          "name": "et-xmlfile",
+          "version": "2.0.0"
+        }
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.5",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "marin-links",
+        "marin-qr"
+      ],
+      "use": "Needed by the QR readers",
+      "source": "https://pypi.org/project/numpy/",
+      "license": "BSD-3-Clause",
+      "owner": "Platform owner",
+      "reason": "Tests read QR images back to prove they scan.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": "4.13.0.92",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "marin-links",
+        "marin-qr"
+      ],
+      "use": "Read QR codes in tests",
+      "source": "https://pypi.org/project/opencv-python-headless/",
+      "license": "Apache-2.0",
+      "owner": "Platform owner",
+      "reason": "Tests read QR images back to prove they scan.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "modules": [
+        "cv2"
+      ]
+    },
+    {
+      "name": "pyzbar",
+      "version": "0.1.9",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "marin-links",
+        "marin-qr"
+      ],
+      "use": "A second QR reader in tests",
+      "source": "https://pypi.org/project/pyzbar/",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "A second reader catches codes that only one scanner can read. Phase 4 tests whether one is enough.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "marin-app-shell",
+        "marin-data",
+        "marin-ui"
+      ],
+      "use": "Check data files against their rules",
+      "source": "https://pypi.org/project/jsonschema/",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Checks our data and filter files against published rules.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "brings": [
+        {
+          "name": "attrs",
+          "version": "26.1.0"
+        },
+        {
+          "name": "jsonschema-specifications",
+          "version": "2025.9.1"
+        },
+        {
+          "name": "rpds-py",
+          "version": "2026.6.3"
+        }
+      ]
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "marin-data"
+      ],
+      "use": "Find the rules a data file names",
+      "source": "https://pypi.org/project/referencing/",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Needed by the schemaGov checks.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "pyshacl",
+      "version": "0.40.1",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "marin-data"
+      ],
+      "use": "Check linked data against the schemaGov shapes",
+      "source": "https://pypi.org/project/pyshacl/",
+      "license": "Apache-2.0",
+      "owner": "Platform owner",
+      "reason": "Needed by the schemaGov checks.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "brings": [
+        {
+          "name": "owlrl",
+          "version": "7.6.2"
+        },
+        {
+          "name": "packaging",
+          "version": "26.3"
+        },
+        {
+          "name": "prettytable",
+          "version": "3.18.0"
+        },
+        {
+          "name": "wcwidth",
+          "version": "0.8.3"
+        }
+      ]
+    },
+    {
+      "name": "rdflib",
+      "version": "7.6.0",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "marin-data"
+      ],
+      "use": "Read linked data",
+      "source": "https://pypi.org/project/rdflib/",
+      "license": "BSD-3-Clause",
+      "owner": "Platform owner",
+      "reason": "Needed by the schemaGov checks.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "brings": [
+        {
+          "name": "pyparsing",
+          "version": "3.3.2"
+        }
+      ]
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.12.2",
+      "kind": "pypi",
+      "type": "build",
+      "repos": [
+        "marin-data"
+      ],
+      "use": "Read the County policy pages, run by hand",
+      "source": "https://pypi.org/project/beautifulsoup4/",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Policy pages are uneven HTML, which is hard to read safely by hand.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "modules": [
+        "bs4"
+      ],
+      "brings": [
+        {
+          "name": "soupsieve",
+          "version": "2.5"
+        }
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "12.3.0",
+      "kind": "pypi",
+      "type": "test",
+      "repos": [
+        "marin-census",
+        "marin-ui"
+      ],
+      "use": "Look at the pixels of a checked box",
+      "source": "https://pypi.org/project/pillow/",
+      "license": "MIT-CMU",
+      "owner": "Platform owner",
+      "reason": "Proves a checked box shows its mark in high contrast mode.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "modules": [
+        "PIL"
+      ]
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "kind": "pypi",
+      "type": "build",
+      "repos": [
+        "marin-data"
+      ],
+      "use": "Read a settings file in a retired script",
+      "source": "https://pypi.org/project/pyyaml/",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Temporary. It goes when the retired convert_org.py goes.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "ends": "2027-03-31",
+      "modules": [
+        "yaml"
+      ]
+    },
+    {
+      "name": "actions/checkout",
+      "version": "7.0.1",
+      "kind": "action",
+      "type": "build",
+      "repos": [
+        "*"
+      ],
+      "use": "Get a repo's files in a workflow",
+      "source": "https://github.com/actions/checkout",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Made by GitHub, and pinned to one commit.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "commit": "3d3c42e5aac5ba805825da76410c181273ba90b1"
+    },
+    {
+      "name": "actions/setup-node",
+      "version": "7.2.0",
+      "kind": "action",
+      "type": "build",
+      "repos": [
+        "*"
+      ],
+      "use": "Set the Node version in a workflow",
+      "source": "https://github.com/actions/setup-node",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Made by GitHub, and pinned to one commit.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "commit": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
+    },
+    {
+      "name": "actions/setup-python",
+      "version": "7.1.0",
+      "kind": "action",
+      "type": "build",
+      "repos": [
+        "*"
+      ],
+      "use": "Set the Python version in a workflow",
+      "source": "https://github.com/actions/setup-python",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Made by GitHub, and pinned to one commit.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "commit": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
+    },
+    {
+      "name": "actions/upload-artifact",
+      "version": "7.0.2",
+      "kind": "action",
+      "type": "build",
+      "repos": [
+        "marin-learn"
+      ],
+      "use": "Save PowerPoint test files from a run",
+      "source": "https://github.com/actions/upload-artifact",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Made by GitHub, and pinned to one commit.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "commit": "cf430e030ddbb5b0abf93d22962f4752f3646cd9"
+    },
+    {
+      "name": "actions/upload-pages-artifact",
+      "version": "5.0.0",
+      "kind": "action",
+      "type": "build",
+      "repos": [
+        "marin-mentions"
+      ],
+      "use": "Package the site for GitHub Pages",
+      "source": "https://github.com/actions/upload-pages-artifact",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Made by GitHub, and pinned to one commit.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "commit": "fc324d3547104276b827a68afc52ff2a11cc49c9"
+    },
+    {
+      "name": "actions/deploy-pages",
+      "version": "5.0.1",
+      "kind": "action",
+      "type": "build",
+      "repos": [
+        "marin-mentions"
+      ],
+      "use": "Publish the site to GitHub Pages",
+      "source": "https://github.com/actions/deploy-pages",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Made by GitHub, and pinned to one commit.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "commit": "368f82528645a54fb793d4d04e342629a3f51346"
+    },
+    {
+      "name": "mcr.microsoft.com/playwright/python",
+      "version": "v1.65.2-noble",
+      "kind": "container",
+      "type": "test",
+      "repos": [
+        "*"
+      ],
+      "use": "Run browser tests with Chromium already installed",
+      "source": "https://mcr.microsoft.com/artifact/mar/playwright/python/about",
+      "license": "Apache-2.0",
+      "owner": "Platform owner",
+      "reason": "Keeps the browser and the test tool at matching versions.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "Node.js",
+      "version": "24",
+      "kind": "runtime",
+      "type": "build",
+      "repos": [
+        "*"
+      ],
+      "use": "Run tests and build scripts",
+      "source": "https://nodejs.org/",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "One supported long-term version everywhere.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "Python",
+      "version": "3.12",
+      "kind": "runtime",
+      "type": "build",
+      "repos": [
+        "*"
+      ],
+      "use": "Run tests and build scripts",
+      "source": "https://www.python.org/",
+      "license": "PSF-2.0",
+      "owner": "Platform owner",
+      "reason": "One supported version everywhere.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "Python",
+      "version": "3.13",
+      "kind": "runtime",
+      "type": "test",
+      "repos": [
+        "marin-qr"
+      ],
+      "use": "Run the QR tests",
+      "source": "https://www.python.org/",
+      "license": "PSF-2.0",
+      "owner": "Platform owner",
+      "reason": "The QR readers were tested together on this version.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "govfresh/schemaGov",
+      "version": "2026 copy",
+      "kind": "repository",
+      "type": "test",
+      "repos": [
+        "marin-data"
+      ],
+      "use": "The rules our data is checked against",
+      "source": "https://github.com/govfresh/schemaGov",
+      "license": "CC0-1.0",
+      "owner": "Platform owner",
+      "reason": "Our data follows this standard, so we check against it.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "commit": "314fa496c43abf0eb62fb74a3a2dded666b286d4"
+    },
+    {
+      "name": "libreoffice-impress",
+      "version": "Ubuntu's current version",
+      "kind": "system",
+      "type": "test",
+      "repos": [
+        "marin-learn"
+      ],
+      "use": "Turn PowerPoint files into pictures for review",
+      "source": "https://packages.ubuntu.com/libreoffice-impress",
+      "license": "MPL-2.0",
+      "owner": "Platform owner",
+      "reason": "A Linux tool for tests only, approved by name. It never reaches visitors.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "poppler-utils",
+      "version": "Ubuntu's current version",
+      "kind": "system",
+      "type": "test",
+      "repos": [
+        "marin-learn"
+      ],
+      "use": "Turn PDF pages into pictures for review",
+      "source": "https://packages.ubuntu.com/poppler-utils",
+      "license": "GPL-2.0-or-later",
+      "owner": "Platform owner",
+      "reason": "A Linux tool for tests only, approved by name. It never reaches visitors.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "imagemagick",
+      "version": "Ubuntu's current version",
+      "kind": "system",
+      "type": "test",
+      "repos": [
+        "marin-learn"
+      ],
+      "use": "Join review pictures",
+      "source": "https://packages.ubuntu.com/imagemagick",
+      "license": "ImageMagick",
+      "owner": "Platform owner",
+      "reason": "A Linux tool for tests only, approved by name. It never reaches visitors.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "libzbar0",
+      "version": "Ubuntu's current version",
+      "kind": "system",
+      "type": "test",
+      "repos": [
+        "marin-qr"
+      ],
+      "use": "Needed by pyzbar",
+      "source": "https://packages.ubuntu.com/libzbar0",
+      "license": "LGPL-2.1-or-later",
+      "owner": "Platform owner",
+      "reason": "A Linux tool for tests only, approved by name. It never reaches visitors.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11"
+    },
+    {
+      "name": "GitHub API for Updates",
+      "version": "v3",
+      "kind": "host",
+      "type": "visitor",
+      "repos": [
+        "*"
+      ],
+      "use": "Show an app's recent updates",
+      "source": "https://docs.github.com/rest",
+      "license": "GitHub terms of service",
+      "owner": "Platform owner",
+      "reason": "Temporary until a daily job saves the updates on our own site. GitHub sees the visitor's IP address.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "ends": "2027-03-31",
+      "hosts": [
+        "api.github.com"
+      ],
+      "directives": [
+        "connect-src"
+      ]
+    },
+    {
+      "name": "Marin County open data",
+      "version": "Live service",
+      "kind": "host",
+      "type": "visitor",
+      "repos": [
+        "marin-jobs",
+        "marin-meeting-meter",
+        "marin-software"
+      ],
+      "use": "Show County salary, job and software data",
+      "source": "https://data.marincounty.gov/",
+      "license": "Public data",
+      "owner": "Platform owner",
+      "reason": "The County's own published data.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "hosts": [
+        "data.marincounty.gov"
+      ],
+      "directives": [
+        "connect-src"
+      ]
+    },
+    {
+      "name": "Marin Links server",
+      "version": "Live service",
+      "kind": "host",
+      "type": "visitor",
+      "repos": [
+        "marin-links"
+      ],
+      "use": "Make short links and show how often they are used",
+      "source": "https://l.marinhhs.org/",
+      "license": "County service",
+      "owner": "Platform owner",
+      "reason": "Short links need a server, and this is the County's own.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "hosts": [
+        "l.marinhhs.org"
+      ],
+      "directives": [
+        "connect-src"
+      ]
+    },
+    {
+      "name": "Marin Links visit counter",
+      "version": "Live script",
+      "kind": "host",
+      "type": "visitor",
+      "repos": [
+        "marin-meeting-meter"
+      ],
+      "use": "Count visits",
+      "source": "https://l.marinhhs.org/s/assets/pageview.js",
+      "license": "County service",
+      "owner": "Platform owner",
+      "reason": "Temporary. A live script can change with no review, which is a hard stop. Replace it with a reviewed copy or remove it by the end date.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "ends": "2027-01-31",
+      "hosts": [
+        "l.marinhhs.org"
+      ],
+      "directives": [
+        "script-src",
+        "connect-src"
+      ]
+    },
+    {
+      "name": "GitHub API for Tech data",
+      "version": "Live service",
+      "kind": "service",
+      "type": "build",
+      "repos": [
+        "marin-os"
+      ],
+      "use": "Read each repo's facts once a week",
+      "source": "https://docs.github.com/rest",
+      "license": "Service terms",
+      "owner": "Platform owner",
+      "reason": "Runs in a weekly job with GitHub's own token. No visitor data.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "hosts": [
+        "api.github.com"
+      ]
+    },
+    {
+      "name": "PageSpeed Insights API",
+      "version": "Live service",
+      "kind": "service",
+      "type": "build",
+      "repos": [
+        "marin-os"
+      ],
+      "use": "Score each app's speed and accessibility once a week",
+      "source": "https://developers.google.com/speed/docs/insights/v5/get-started",
+      "license": "Service terms",
+      "owner": "Platform owner",
+      "reason": "The live accessibility and speed check. No visitor data.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "hosts": [
+        "www.googleapis.com"
+      ]
+    },
+    {
+      "name": "YouTube Data API",
+      "version": "Live service",
+      "kind": "service",
+      "type": "build",
+      "repos": [
+        "marin-mentions"
+      ],
+      "use": "Find videos that mention the County",
+      "source": "https://developers.google.com/youtube/v3",
+      "license": "Service terms",
+      "owner": "Platform owner",
+      "reason": "Runs in a scheduled job with a secret key. No visitor data.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "hosts": [
+        "www.googleapis.com"
+      ]
+    },
+    {
+      "name": "Bluesky API",
+      "version": "Live service",
+      "kind": "service",
+      "type": "build",
+      "repos": [
+        "marin-mentions"
+      ],
+      "use": "Find posts that mention the County",
+      "source": "https://docs.bsky.app/",
+      "license": "Service terms",
+      "owner": "Platform owner",
+      "reason": "Runs in a scheduled job with a secret password. No visitor data.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "hosts": [
+        "api.bsky.app",
+        "bsky.app"
+      ]
+    },
+    {
+      "name": "News feeds",
+      "version": "Live service",
+      "kind": "service",
+      "type": "build",
+      "repos": [
+        "marin-mentions"
+      ],
+      "use": "Find news that mentions the County",
+      "source": "https://news.google.com/",
+      "license": "Service terms",
+      "owner": "Platform owner",
+      "reason": "Public feeds read by a scheduled job. No visitor data.",
+      "approved": "2026-12-11",
+      "review": "2027-12-11",
+      "hosts": [
+        "news.google.com"
+      ]
+    }
+  ],
+  "firstParty": [
+    {
+      "repo": "marin-app-shell",
+      "path": "dist/",
+      "reason": "The App Shell's own build. Pico CSS inside it has its own entry."
+    },
+    {
+      "repo": "marin-app-shell",
+      "path": "vendor/marin-ui/",
+      "reason": "Our own Marin UI files, copied by a script."
+    },
+    {
+      "repo": "marin-csv",
+      "path": "vendor/third-party/vendor-status.js",
+      "reason": "Our own file that says which libraries are installed."
+    },
+    {
+      "repo": "marin-learn",
+      "path": "js/core/schema-data.js",
+      "reason": "Our own file, made from the Learn schema."
+    }
+  ]
+}
