@@ -20,6 +20,10 @@
       "review": "2027-12-11",
       "sha256": {
         "xlsx.full.min.js": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41"
+      },
+      "advisories": {
+        "ecosystem": "npm",
+        "package": "xlsx"
       }
     },
     {
@@ -45,6 +49,10 @@
       "ends": "2027-06-30",
       "sha256": {
         "chart.min.js": "ecc3cd1eeb8c34d2178e3f59fd63ec5a3d84358c11730af0b9958dc886d7652a"
+      },
+      "advisories": {
+        "ecosystem": "npm",
+        "package": "chart.js"
       }
     },
     {
@@ -65,6 +73,10 @@
       "review": "2027-12-11",
       "sha256": {
         "pico.min.css": "fbc9a63fc9fc9f72d12fd7fc9806e11fa9f77ae4f9cad146b27003a1119ba3db"
+      },
+      "advisories": {
+        "ecosystem": "npm",
+        "package": "@picocss/pico"
       }
     },
     {
@@ -123,6 +135,10 @@
       "sha256": {
         "tabulator.min.js": "5f945a0327dacb19e50e1abed0942d2563848bcf5220998df325afa74cce3c34",
         "tabulator.min.css": "ff598d8e961398e09a8e52ab21740e5ed952c84feebbdacec8f8a362dd3f73db"
+      },
+      "advisories": {
+        "ecosystem": "npm",
+        "package": "tabulator-tables"
       }
     },
     {
@@ -142,6 +158,10 @@
       "review": "2027-12-11",
       "sha256": {
         "papaparse.min.js": "4d5d2d6e3282b66aafaa5e6de8ca3ae06f8d3440111ae99c6a30f6c00cfac33e"
+      },
+      "advisories": {
+        "ecosystem": "npm",
+        "package": "papaparse"
       }
     },
     {
@@ -167,7 +187,11 @@
           "name": "jszip",
           "version": "3.10.1"
         }
-      ]
+      ],
+      "advisories": {
+        "ecosystem": "npm",
+        "package": "pptxgenjs"
+      }
     },
     {
       "name": "zip.js",
@@ -186,6 +210,10 @@
       "review": "2027-12-11",
       "sha256": {
         "zip-native.min.js": "b46bed51fc8397a12dcb7e2948cf36f0ebfeb49fd2335cac66f2ce3b082769d5"
+      },
+      "advisories": {
+        "ecosystem": "npm",
+        "package": "@zip.js/zip.js"
       }
     },
     {
@@ -206,6 +234,11 @@
       "review": "2027-12-11",
       "sha256": {
         "qrcode.js": "6a0ea00c5af45f5364d2a8e5446407d031ec52de944fe71f1b524e88bfed4bf5"
+      },
+      "advisories": {
+        "ecosystem": "npm",
+        "package": "qrcode-terminal",
+        "version": "0.12.0"
       }
     },
     {
@@ -346,6 +379,10 @@
       "review": "2027-12-11",
       "sha256": {
         "axe.min.js": "29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c"
+      },
+      "advisories": {
+        "ecosystem": "npm",
+        "package": "axe-core"
       }
     },
     {
