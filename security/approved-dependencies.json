@@ -953,7 +953,7 @@
       "source": "https://docs.github.com/rest",
       "license": "GitHub terms of service",
       "owner": "Platform owner",
-      "reason": "Temporary until a daily job saves the updates on our own site. GitHub sees the visitor's IP address.",
+      "reason": "Temporary. marin-data now saves each app's updates every day, and the shell reads that file. This entry goes once every app has installed that shell release. GitHub sees the visitor's IP address.",
       "approved": "2026-12-11",
       "review": "2027-12-11",
       "ends": "2027-03-31",
@@ -1042,11 +1042,11 @@
       "repos": [
         "marin-data"
       ],
-      "use": "Read each repo's facts once a week",
+      "use": "Read each repo's facts once a week, and its merged pull requests once a day for Updates",
       "source": "https://docs.github.com/rest",
       "license": "Service terms",
       "owner": "Platform owner",
-      "reason": "Runs in a weekly job with GitHub's own token. No visitor data.",
+      "reason": "Runs in marin-data's scheduled jobs with GitHub's own token. No visitor data.",
       "approved": "2026-12-11",
       "review": "2027-12-11",
       "hosts": [
