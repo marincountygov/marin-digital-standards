@@ -766,6 +766,7 @@
       "kind": "action",
       "type": "build",
       "repos": [
+        "marin-data",
         "marin-mentions"
       ],
       "use": "Package the site for GitHub Pages",
@@ -783,6 +784,7 @@
       "kind": "action",
       "type": "build",
       "repos": [
+        "marin-data",
         "marin-mentions"
       ],
       "use": "Publish the site to GitHub Pages",
@@ -1038,7 +1040,7 @@
       "kind": "service",
       "type": "build",
       "repos": [
-        "marin-os"
+        "marin-data"
       ],
       "use": "Read each repo's facts once a week",
       "source": "https://docs.github.com/rest",
@@ -1057,7 +1059,7 @@
       "kind": "service",
       "type": "build",
       "repos": [
-        "marin-os"
+        "marin-data"
       ],
       "use": "Score each app's speed and accessibility once a week",
       "source": "https://developers.google.com/speed/docs/insights/v5/get-started",
