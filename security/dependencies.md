@@ -128,6 +128,8 @@ Each entry holds:
 | `sha256`, `integrity` or `commit` | How the check knows the file is genuine |
 | `brings` | Packages that come with it |
 | `hosts`, `directives` | For an outside host: its address, and what a page may use it for |
+| `advisories` | For a library file: its package, such as `{"ecosystem": "npm", "package": "chart.js"}`, so the weekly check can look it up. Add `version` when the file's version is not the package's |
+| `acceptedAdvisories` | A published flaw that does not affect us: its `id`, the `reason`, and an `until` date. After that date the weekly check lists it again |
 
 `firstParty` at the end of the list names files that look like outside code but are ours.
 
@@ -140,6 +142,17 @@ python3 marin-app-shell/scripts/audit-dependencies.py marin-magic
 ```
 
 It finds library files, fonts, packages, imports, install commands, GitHub Actions, containers and outside hosts. It cannot recognize a short piece of copied code or see what a data job downloads, so reviewers still look for those.
+
+Every week, marin-os runs two more checks in its Weekly dependency check job. A failed run is the alert.
+
+- The sweep copies every repository, except marin-budget for now, and runs the same audit on each, so anything that got past a repository's own checks still turns up.
+- The advisory check looks up every npm and pypi package, every package one brings, every GitHub Action, and every library file with `advisories` in GitHub's advisory database. It lists each published flaw at the approved version, with the version that fixes it.
+
+To run the advisory check by hand:
+
+```sh
+python3 marin-app-shell/scripts/check-advisories.py
+```
 
 ## After approval
 
@@ -155,7 +168,7 @@ It finds library files, fonts, packages, imports, install commands, GitHub Actio
 | When | What happens |
 |---|---|
 | Every pull request | The check compares the repository with the approved list |
-| Every week | A job compares the list with published security flaws. This job is not built yet. Until it is, the platform owner checks by hand when a flaw is announced |
+| Every week | The Weekly dependency check job in marin-os sweeps every repository and compares the list with published security flaws |
 | A serious flaw that affects us | Fix, remove or turn off the feature within 7 days |
 | Any other flaw that affects us | Fix within 30 days |
 | A normal new release | Wait 14 days before taking it, in case it has problems. Security fixes do not wait |
