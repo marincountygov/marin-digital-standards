@@ -605,7 +605,7 @@
       "license": "MIT",
       "owner": "Platform owner",
       "reason": "Policy pages are uneven HTML, which is hard to read safely by hand.",
-      "approved": "2026-12-11",
+      "approved": "2026-12-14",
       "review": "2027-12-11",
       "modules": [
         "bs4"
@@ -613,8 +613,27 @@
       "brings": [
         {
           "name": "soupsieve",
-          "version": "2.5"
+          "version": "4.0.0"
         }
+      ]
+    },
+    {
+      "name": "soupsieve",
+      "version": "4.0.0",
+      "kind": "pypi",
+      "type": "build",
+      "repos": [
+        "marin-data"
+      ],
+      "use": "Comes with beautifulsoup4, pinned so a newer copy with new flaws is never picked up by chance",
+      "source": "https://pypi.org/project/soupsieve/",
+      "license": "MIT",
+      "owner": "Platform owner",
+      "reason": "Version 2.5 had 8 published flaws. Pinning it keeps every setup on the fixed version.",
+      "approved": "2026-12-14",
+      "review": "2027-12-14",
+      "modules": [
+        "soupsieve"
       ]
     },
     {
@@ -635,7 +654,7 @@
     },
     {
       "name": "pillow",
-      "version": "12.3.0",
+      "version": "13.0.0",
       "kind": "pypi",
       "type": "test",
       "repos": [
@@ -647,7 +666,7 @@
       "license": "MIT-CMU",
       "owner": "Platform owner",
       "reason": "Proves a checked box shows its mark in high contrast mode.",
-      "approved": "2026-12-11",
+      "approved": "2026-12-14",
       "review": "2027-12-11",
       "modules": [
         "PIL"
