@@ -184,6 +184,6 @@ Only to fix a security problem or an app that is down. The platform owner approv
 |---|---|---|
 | A sample-data library for five kinds of made-up values | Declined | 786 KB, no longer maintained, and a short list of our own does the job |
 | A library for one SHA-256 hash | Declined | Browsers include it |
-| A chart library used by six apps | Approved until a date | One shared copy with no extra packages, while we try our own accessible charts |
+| A chart library used by six apps | Approved until a date | One shared copy with no extra packages, while the apps move to our own charts in the App Shell. Each app comes off the list as it moves |
 | An accessibility scanner | Approved, test | Never reaches visitors, and improves every app |
 | A visit counter loaded live from another server | Declined as built | Code could change with no review. Keep a reviewed copy in the app instead |
