@@ -947,16 +947,15 @@
       "kind": "host",
       "type": "visitor",
       "repos": [
-        "*"
+        "marin-budget"
       ],
       "use": "Show an app's recent updates",
       "source": "https://docs.github.com/rest",
       "license": "GitHub terms of service",
       "owner": "Platform owner",
-      "reason": "Temporary. marin-data now saves each app's updates every day, and the shell reads that file. This entry goes once every app has installed that shell release. GitHub sees the visitor's IP address.",
+      "reason": "Only Marin Budget still asks GitHub from the visitor's browser, because it is on hold and has the older shell. Every other app reads the updates marin-data saves every day. Remove this entry in the pull request that moves Marin Budget onto the current shell. GitHub sees the visitor's IP address.",
       "approved": "2026-12-11",
       "review": "2027-12-11",
-      "ends": "2027-03-31",
       "hosts": [
         "api.github.com"
       ],
