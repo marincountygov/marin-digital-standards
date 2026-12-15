@@ -32,7 +32,7 @@ The solid button, the main action of a screen, is Blue (`#0777cf`) with white te
 
 ## Charts and diagrams
 
-Use County palette colors when feasible, the fewest colors needed to distinguish categories, and the permitted font/background pairings above. Label directly where practical. Avoid heavy gradients, 3D effects, texture fills, and decorative chartjunk. Make the main takeaway visually prominent, not just present.
+Use County palette colors when feasible, the fewest colors needed to distinguish categories, and the permitted font/background pairings above. MarinOS charts use palette colors only (`marin-ui`'s `--app-chart-1` to 6); Light Gray and Gold appear only on dark backgrounds, where they meet 3:1. Label directly where practical. Avoid heavy gradients, 3D effects, texture fills, and decorative chartjunk. Make the main takeaway visually prominent, not just present.
 
 ## Related standards
 
