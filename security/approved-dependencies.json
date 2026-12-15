@@ -27,31 +27,6 @@
       }
     },
     {
-      "name": "Chart.js",
-      "version": "4.5.1",
-      "kind": "file",
-      "type": "visitor",
-      "repos": [
-        "marin-census",
-        "marin-ui"
-      ],
-      "use": "Draw charts",
-      "source": "https://www.npmjs.com/package/chart.js",
-      "license": "MIT",
-      "owner": "Platform owner",
-      "reason": "One shared copy, no extra packages. Temporary while the apps move to the App Shell's own charts (marincharts.js); each app comes off this list as it moves.",
-      "approved": "2026-12-11",
-      "review": "2027-12-11",
-      "ends": "2027-06-30",
-      "sha256": {
-        "chart.min.js": "ecc3cd1eeb8c34d2178e3f59fd63ec5a3d84358c11730af0b9958dc886d7652a"
-      },
-      "advisories": {
-        "ecosystem": "npm",
-        "package": "chart.js"
-      }
-    },
-    {
       "name": "Pico CSS",
       "version": "2.1.1",
       "kind": "file",

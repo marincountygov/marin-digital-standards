@@ -128,7 +128,7 @@ Each entry holds:
 | `sha256`, `integrity` or `commit` | How the check knows the file is genuine |
 | `brings` | Packages that come with it |
 | `hosts`, `directives` | For an outside host: its address, and what a page may use it for |
-| `advisories` | For a library file: its package, such as `{"ecosystem": "npm", "package": "chart.js"}`, so the weekly check can look it up. Add `version` when the file's version is not the package's |
+| `advisories` | For a library file: its package, such as `{"ecosystem": "npm", "package": "xlsx"}`, so the weekly check can look it up. Add `version` when the file's version is not the package's |
 | `acceptedAdvisories` | A published flaw that does not affect us: its `id`, the `reason`, and an `until` date. After that date the weekly check lists it again |
 
 `firstParty` at the end of the list names files that look like outside code but are ours.
@@ -184,6 +184,6 @@ Only to fix a security problem or an app that is down. The platform owner approv
 |---|---|---|
 | A sample-data library for five kinds of made-up values | Declined | 786 KB, no longer maintained, and a short list of our own does the job |
 | A library for one SHA-256 hash | Declined | Browsers include it |
-| A chart library used by six apps | Approved until a date | One shared copy with no extra packages, while the apps move to our own charts in the App Shell. Each app comes off the list as it moves |
+| A chart library used by six apps | Approved until a date, then removed (2026-12-15) | One shared copy with no extra packages, while the apps moved to our own charts in the App Shell. Each app came off the list as it moved, and the entry went when the last one did. The App Shell's `audit-charts.py` keeps chart libraries out |
 | An accessibility scanner | Approved, test | Never reaches visitors, and improves every app |
 | A visit counter loaded live from another server | Declined as built | Code could change with no review. Keep a reviewed copy in the app instead |
