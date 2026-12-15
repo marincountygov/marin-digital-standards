@@ -14,4 +14,4 @@ Affected standards:
 - `accessibility/standard.md`, `accessibility/testing.md`
 - `security/dependencies.md` and `security/approved-dependencies.json` (Chart.js)
 
-Implementation: Marin UI 2.5.0 (`shared/charts.js`, chart colors) and Marin App Shell (`charts.js`, `[data-chart]`, `marinChart`).
+Implementation: Marin UI 2.5.0 (`shared/marincharts.js`, chart colors) and Marin App Shell (`marincharts.js`, `[data-chart]`, `marinChart`).

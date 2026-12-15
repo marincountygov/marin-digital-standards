@@ -1,6 +1,6 @@
 # Charts
 
-A chart shows numbers as shapes. Everything it shows must also be reachable as words and numbers, with a keyboard, without vision, and without color. Every MarinOS chart comes from the App Shell's shared chart component (`charts.js`, see `marin-ui/docs/components.md`, "Charts"), which meets these requirements; no app draws its own.
+A chart shows numbers as shapes. Everything it shows must also be reachable as words and numbers, with a keyboard, without vision, and without color. Every MarinOS chart comes from the App Shell's shared chart component (`marincharts.js`, see `marin-ui/docs/components.md`, "Charts"), which meets these requirements; no app draws its own.
 
 Charts meet WCAG 2.2 AA, and the AAA rules that apply to them.
 
