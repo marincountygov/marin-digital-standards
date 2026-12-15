@@ -25,6 +25,7 @@ WCAG itself stays authoritative and external; this domain does not fork or copy 
 - [`forms.md`](forms.md)
 - [`color-and-contrast.md`](color-and-contrast.md)
 - [`documents.md`](documents.md) — PDF, Word, PowerPoint, and email.
+- [`charts.md`](charts.md) — text alternative, table, readout, contrast, keyboard, reflow and testing for charts.
 - [`maps.md`](maps.md) — markers, keyboard and screen reader behavior, text alternative, scrolling, and testing for maps.
 - [`testing.md`](testing.md) — what must be verified before publication, including browser-computed accessibility semantics (policy only; the detailed testing workflow itself is a `marin-skills/accessibility-review` concern).
 

@@ -33,8 +33,7 @@
       "type": "visitor",
       "repos": [
         "marin-census",
-        "marin-docs",
-        "marin-links",
+          "marin-links",
         "marin-mentions",
         "marin-pulse",
         "marin-ui"
@@ -43,7 +42,7 @@
       "source": "https://www.npmjs.com/package/chart.js",
       "license": "MIT",
       "owner": "Platform owner",
-      "reason": "One shared copy, no extra packages. Temporary while we try our own accessible charts.",
+      "reason": "One shared copy, no extra packages. Temporary while the apps move to the App Shell's own charts (marincharts.js); each app comes off this list as it moves.",
       "approved": "2026-12-11",
       "review": "2027-12-11",
       "ends": "2027-06-30",
