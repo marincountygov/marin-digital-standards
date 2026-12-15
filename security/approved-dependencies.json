@@ -303,32 +303,6 @@
       ]
     },
     {
-      "name": "js-yaml",
-      "version": "4.3.2",
-      "kind": "npm",
-      "type": "build",
-      "repos": [
-        "marin-mentions"
-      ],
-      "use": "Read the monitor settings files",
-      "source": "https://www.npmjs.com/package/js-yaml",
-      "license": "MIT",
-      "owner": "Platform owner",
-      "reason": "Temporary until the settings files move to JSON.",
-      "approved": "2026-12-11",
-      "review": "2027-12-11",
-      "ends": "2027-03-31",
-      "integrity": "sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==",
-      "brings": [
-        {
-          "name": "argparse",
-          "version": "2.0.1",
-          "license": "Python-2.0",
-          "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="
-        }
-      ]
-    },
-    {
       "name": "papaparse",
       "version": "5.7.0",
       "kind": "npm",
@@ -443,7 +417,7 @@
         "marin-links",
         "marin-qr"
       ],
-      "use": "Needed by the QR readers",
+      "use": "Needed by the QR reader",
       "source": "https://pypi.org/project/numpy/",
       "license": "BSD-3-Clause",
       "owner": "Platform owner",
@@ -464,29 +438,12 @@
       "source": "https://pypi.org/project/opencv-python-headless/",
       "license": "Apache-2.0",
       "owner": "Platform owner",
-      "reason": "Tests read QR images back to prove they scan.",
+      "reason": "Tests read QR images back to prove they scan. It read every test code that a second reader did, so it is the only one.",
       "approved": "2026-12-11",
       "review": "2027-12-11",
       "modules": [
         "cv2"
       ]
-    },
-    {
-      "name": "pyzbar",
-      "version": "0.1.9",
-      "kind": "pypi",
-      "type": "test",
-      "repos": [
-        "marin-links",
-        "marin-qr"
-      ],
-      "use": "A second QR reader in tests",
-      "source": "https://pypi.org/project/pyzbar/",
-      "license": "MIT",
-      "owner": "Platform owner",
-      "reason": "A second reader catches codes that only one scanner can read. Phase 4 tests whether one is enough.",
-      "approved": "2026-12-11",
-      "review": "2027-12-11"
     },
     {
       "name": "jsonschema",
@@ -920,22 +877,6 @@
       "use": "Join review pictures",
       "source": "https://packages.ubuntu.com/imagemagick",
       "license": "ImageMagick",
-      "owner": "Platform owner",
-      "reason": "A Linux tool for tests only, approved by name. It never reaches visitors.",
-      "approved": "2026-12-11",
-      "review": "2027-12-11"
-    },
-    {
-      "name": "libzbar0",
-      "version": "Ubuntu's current version",
-      "kind": "system",
-      "type": "test",
-      "repos": [
-        "marin-qr"
-      ],
-      "use": "Needed by pyzbar",
-      "source": "https://packages.ubuntu.com/libzbar0",
-      "license": "LGPL-2.1-or-later",
       "owner": "Platform owner",
       "reason": "A Linux tool for tests only, approved by name. It never reaches visitors.",
       "approved": "2026-12-11",
