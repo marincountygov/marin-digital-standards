@@ -33,8 +33,6 @@
       "type": "visitor",
       "repos": [
         "marin-census",
-        "marin-links",
-        "marin-pulse",
         "marin-ui"
       ],
       "use": "Draw charts",
