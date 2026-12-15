@@ -6,7 +6,11 @@ Charts meet WCAG 2.2 AA, and the AAA rules that apply to them.
 
 ## Requirements
 
-- **Text alternative (1.1.1).** A chart has a name and a sentence with the real result ("Top: Marin IJ with 120, of 5 shown"), never a generic caption, and a table with the same numbers. Both are made again whenever the data changes.
+- **Text alternative (1.1.1).** A chart has a name (its title) and a sentence with the real result ("Largest: Marin IJ at 120, of 5 shown"), never a generic caption. The sentence is shown under the title for everyone, not hidden for screen readers alone.
+- **Made from the data, by code.** The sentence and the readout's words are worked out from the numbers on every redraw. They are never written by hand or by AI, and an app cannot pass its own: a written sentence goes stale when the data changes, and a sentence the data does not prove is not allowed.
+- **Data table.** Under every chart is a closed "Data table" (a native `details`) with the same numbers in a table that sorts by any column (1.3.1). It opens for printing. It is left out only when the same table is right beside the chart.
+- **Where you are (1.3.1).** The readout says where the point is ("3 of 30") and, on a line, the change from the point before ("up 4 from Nov 2").
+- **Units (3.3.2, 1.3.1).** When the title does not say what the numbers count, the chart names its unit on the value axis ("Mentions per day").
 - **Not color alone (1.4.1).** Series are named directly where there is room (at a line's end, on the first group of bars or columns), or in a legend in the same order as the bars, and each line has its own dash. No texture fills (`brand/color.md`).
 - **Brand colors.** Series use County palette colors only, the fewest the question needs (`brand/color.md`, "Charts and diagrams").
 - **Contrast.** Words in a chart are 7:1 on the card (1.4.6). Bars and lines are 3:1 against the card, in light and dark (1.4.11).
@@ -16,6 +20,7 @@ Charts meet WCAG 2.2 AA, and the AAA rules that apply to them.
 - **Zoom and reflow (1.4.4, 1.4.10).** Nothing is lost or cut off at 320 CSS pixels wide or with 200% text. Long names wrap; they are never cut.
 - **Motion (2.3.3).** No animation.
 - **High contrast.** In Windows high contrast mode, marks and words take the system colors.
+- **Print.** A printed chart shows its Data table, open, and no readout.
 - **Copy and Download.** A chart copies and downloads its data (CSV, JSON, Markdown), not only its picture. The picture carries the title and the card's background, so it explains itself when pasted.
 
 ## Testing
