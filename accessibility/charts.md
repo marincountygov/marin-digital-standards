@@ -14,7 +14,7 @@ Charts meet WCAG 2.2 AA, and the AAA rules that apply to them.
 - **Not color alone (1.4.1).** Series are named directly where there is room (at a line's end, on the first group of bars or columns), or in a legend in the same order as the bars, and each line has its own dash. No texture fills (`brand/color.md`).
 - **Brand colors.** Series use County palette colors only, the fewest the question needs (`brand/color.md`, "Charts and diagrams").
 - **Contrast.** Words in a chart are 7:1 on the card (1.4.6). Bars and lines are 3:1 against the card, in light and dark (1.4.11).
-- **Values without hover.** Exact values are on the chart (at the end of a bar), or in a readout that works with a mouse, a tap and the arrow keys. The chart is one tab stop, not one per point (2.1.3).
+- **Values without hover.** Exact values are on the chart where they fit (at the end of a bar), and every chart has a readout that works with a mouse, a tap and the arrow keys, so each value, its margin of error and its place can be read the same way on every chart. The chart is one tab stop, not one per point (2.1.3).
 - **Hover content (1.4.13).** The readout can be closed with Escape and stays until the person moves on.
 - **Focus (2.4.13).** The chart's focus outline is thick and clear.
 - **Zoom and reflow (1.4.4, 1.4.10).** Nothing is lost or cut off at 320 CSS pixels wide or with 200% text. Long names wrap; they are never cut.
