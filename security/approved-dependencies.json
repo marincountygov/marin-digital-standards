@@ -33,8 +33,7 @@
       "type": "visitor",
       "repos": [
         "marin-census",
-          "marin-links",
-        "marin-mentions",
+        "marin-links",
         "marin-pulse",
         "marin-ui"
       ],
