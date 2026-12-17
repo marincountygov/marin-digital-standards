@@ -922,30 +922,6 @@
       ]
     },
     {
-      "name": "Marin Links visit counter",
-      "version": "Live script",
-      "kind": "host",
-      "type": "visitor",
-      "repos": [
-        "marin-meeting-meter"
-      ],
-      "use": "Count visits",
-      "source": "https://l.marinhhs.org/s/assets/pageview.js",
-      "license": "County service",
-      "owner": "Platform owner",
-      "reason": "Temporary. A live script can change with no review, which is a hard stop. Replace it with a reviewed copy or remove it by the end date.",
-      "approved": "2026-12-11",
-      "review": "2027-12-11",
-      "ends": "2027-01-31",
-      "hosts": [
-        "l.marinhhs.org"
-      ],
-      "directives": [
-        "script-src",
-        "connect-src"
-      ]
-    },
-    {
       "name": "GitHub API for Tech data",
       "version": "Live service",
       "kind": "service",

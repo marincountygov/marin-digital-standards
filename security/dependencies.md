@@ -186,4 +186,4 @@ Only to fix a security problem or an app that is down. The platform owner approv
 | A library for one SHA-256 hash | Declined | Browsers include it |
 | A chart library used by six apps | Approved until a date, then removed (2026-12-15) | One shared copy with no extra packages, while the apps moved to our own charts in the App Shell. Each app came off the list as it moved, and the entry went when the last one did. The App Shell's `audit-charts.py` keeps chart libraries out |
 | An accessibility scanner | Approved, test | Never reaches visitors, and improves every app |
-| A visit counter loaded live from another server | Declined as built | Code could change with no review. Keep a reviewed copy in the app instead |
+| A visit counter loaded live from another server | Approved until a date, then removed (2026-12-17) | Code could change with no review. It was allowed for a short time and then taken out of the one app that used it, so no app loads a live script from another server |
