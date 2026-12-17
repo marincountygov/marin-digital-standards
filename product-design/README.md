@@ -18,6 +18,7 @@ Standards for how Marin digital products are designed and structured — not the
 - Home screen and offline use
 - Project specifications
 - Text, characters, copy and upload
+- Schema-first: words and content from checked data files
 
 ## Files
 
@@ -35,5 +36,6 @@ Standards for how Marin digital products are designed and structured — not the
 - [`maps.md`](maps.md) — when to use a map, location data rules, basemap choice, markers, counts, scrolling, and privacy.
 - [`spec-standard.md`](spec-standard.md) — what a project specification and brief contain, evidence rules, and review criteria.
 - [`plans.md`](plans.md) — where plans for unbuilt work live, and when to delete them.
+- [`schema-first.md`](schema-first.md) — every word a person sees comes from a schema-checked file; why, how it is checked, what is exempt, and the direction for content.
 
 Distilled from `marinskills/digital-service-design` (in full) and the core principles/decision-rules of `marinskills/information-architecture-skill` (its subskill-level workflow detail hasn't had its own migration pass yet — flagged for later, similar to how `content-strategy` was handled).
