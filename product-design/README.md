@@ -15,6 +15,7 @@ Standards for how Marin digital products are designed and structured — not the
 - Runtime dependency rules for application assets
 - Maps
 - Page loading
+- Home screen and offline use
 - Project specifications
 - Text, characters, copy and upload
 
@@ -30,6 +31,7 @@ Standards for how Marin digital products are designed and structured — not the
 - [`runtime-dependencies.md`](runtime-dependencies.md) — local-first rules for fonts, CSS, JavaScript libraries, and other static application assets.
 - [`text-characters-copy-and-upload.md`](text-characters-copy-and-upload.md) — clean HTML on the clipboard, reading and saving files, plain characters for a CMS, and the one upload pattern.
 - [`loading.md`](loading.md) — a page stays still while it loads: layout shift, kept space, status messages, style sheets.
+- [`home-screen-and-offline.md`](home-screen-and-offline.md) — every app can be added to a home screen; the three offline modes and what is never saved.
 - [`maps.md`](maps.md) — when to use a map, location data rules, basemap choice, markers, counts, scrolling, and privacy.
 - [`spec-standard.md`](spec-standard.md) — what a project specification and brief contain, evidence rules, and review criteria.
 - [`plans.md`](plans.md) — where plans for unbuilt work live, and when to delete them.
