@@ -59,7 +59,25 @@ Button text describes the action it performs — *"Submit application,"* not *"S
 
 Do not use "view" in button or link text (*View details*, *View all*, *View learning set*). Name the action or destination instead. When a card has one destination, make its title the link, as on the MarinOS home page, rather than adding a separate button.
 
+## Where words live
+
+Words are written in word lists, not in pages or scripts (`product-design/schema-first.md`). Write and review them there.
+
+| Kind of text | Where it lives | Example |
+|---|---|---|
+| Same in every app | the App Shell's word list (`marin-app-shell/src/text.json`) | "Filters reset.", "Loading {app}…", the no-JavaScript line, the Share menu words |
+| One app's screens | the app's word list (`text.json` next to the page) | "Upload", "Browse files", "Total staff attendees" |
+| Parts the shell draws | the part's own schema file | `home.json`, `filters.json`, `search-sources.json`, `tabs.json`, `form.json` |
+| Facts about things | the app's data or marin-data | department names, aliases, notes the owner asked for |
+| App name, description, owner | `marin.yml` | as today |
+
+- **Every app has the same no-JavaScript line and loading line:** "Turn on JavaScript to use {app}." and "Loading {app}…". When an app's people need more (what the tool needs, how long a large file takes), it adds one line under the standard line. It never replaces it.
+- **One line, one spelling.** A line that means the same thing reads the same everywhere: "Couldn't load …" for a load that failed, "Try again" for a retry.
+- **Labels, tabs and buttons** have no period, are in sentence case and never say "view". The word list's schema checks this.
+- **Exempt:** documentation, content that is itself the product (guides, SOPs, PMRs, course pages), messages only a developer sees, text inside a file the app produces, and one line marked `text-audit: allow` with a reason.
+
 ## Related standards
 
+- `product-design/schema-first.md` for why words live in word lists and how that is checked.
 - `plain-language.md` for organization, sentence structure, and the reasoning behind "answer the reader's question, don't just label the topic."
 - `marin-digital-standards/accessibility/keyboard.md` and `focus.md` for the corresponding structural/operability requirements these labels attach to.
