@@ -42,6 +42,7 @@ Because CSP here is delivered via `<meta>` (see above), `frame-ancestors` is not
 
 - Authentication requirements, provider, and related metadata are declared in `security.json`, but never the credentials, secrets, or provider configuration details themselves.
 - Authorization is enforced server-side wherever there's a server in the picture at all; a purely static, client-side MarinOS app has no server-side enforcement layer to speak of, and its `security.json` should say that plainly rather than imply a check exists.
+- A copy an app saves on the device for offline use is readable without any password screen, so private data is never saved for offline use. `security.json` says what the app saves (in `authentication.notes`). The rules are in `product-design/home-screen-and-offline.md`.
 - Data declarations (collects user data, collects sensitive data, stores personal information, accepts user-submitted content, external data sources) are factual statements, not marketing — understating them is worse than an unflattering true answer.
 
 ## Secrets and dependencies

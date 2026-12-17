@@ -56,7 +56,7 @@ Project name, problem, users, desired outcome, project owner, who tests it befor
 
 ### 2. Platform and delivery
 
-Say who the app is for (staff or public). Name the security profile from `marin-digital-standards/security/profiles.md`: `internal`, `public-web`, `public-api`, `authenticated`, or `custom`. Mark each answer with an evidence status.
+Say who the app is for (staff or public). Name the security profile from `marin-digital-standards/security/profiles.md`: `internal`, `public-web`, `public-api`, `authenticated`, or `custom`. Name the offline mode (`none`, `shell` or `full`) from [`home-screen-and-offline.md`](home-screen-and-offline.md). Mark each answer with an evidence status.
 
 ### 3. Goals
 
