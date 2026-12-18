@@ -11,6 +11,12 @@ The *wording* of forms and error messages. For the structural/technical requirem
 - Break a long form into logical sections with a clear sense of progress.
 - Give an estimated completion time when it's genuinely useful (a 3-minute form and a 45-minute application set very different expectations).
 
+## Help, more about a field, and where the words live
+
+- Help text under a field is one or two short sentences a person needs before they fill it in, such as the format or a limit. If the field needs a longer explanation, such as how a number is worked out, put it behind the field's "More about" button instead.
+- Mark a required field with the word "required," not a star.
+- In MarinOS apps, a field's label, help, placeholder, choices and "More about" text are `form.*` keys in the app's `text.json`, and the field itself is in `form.json`. Error messages are `error.*` keys. See `content-design/interface-writing.md`, "Where words live."
+
 ## Writing error messages
 
 An error message names the field, states the actual problem, and states how to fix it — in that order. *"Invalid input"* fails all three tests. *"Enter an email address, such as name@example.com"* passes.
