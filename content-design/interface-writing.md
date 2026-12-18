@@ -72,7 +72,7 @@ Words are written in word lists, not in pages or scripts (`product-design/schema
 | App name, description, owner | `marin.yml` | as today |
 
 - **Every app has the same no-JavaScript line and loading line:** "Turn on JavaScript to use {app}." and "Loading {app}…". When an app's people need more (what the tool needs, how long a large file takes), it adds one line under the standard line. It never replaces it.
-- **One line, one spelling.** A line that means the same thing reads the same everywhere: "Couldn't load …" for a load that failed, "Try again" for a retry.
+- **One line, one spelling.** A line that means the same thing reads the same everywhere: "Couldn't …" for anything that failed ("Couldn't load …", "Couldn't create the ZIP"), "Try again" for a retry, "canceled" with one l, and an ellipsis as one character ("Preparing…"). A field's label and the help text that names it match ("Last name", not "Last Name").
 - **Labels, tabs and buttons** have no period, are in sentence case and never say "view". The word list's schema checks this.
 - **Exempt:** documentation, content that is itself the product (guides, SOPs, PMRs, course pages), messages only a developer sees, text inside a file the app produces, and one line marked `text-audit: allow` with a reason.
 
